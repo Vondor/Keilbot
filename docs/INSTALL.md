@@ -6,7 +6,7 @@ This is **path 1** in [`AGENTS.md`](../AGENTS.md#which-path-are-you-on): using K
 
 ## How installing will work
 
-**Containers first (D-011, D-025).** Keilbot will ship primarily as a Debian-based container image (ARM64 and x86-64) with a ready compose file. You install a container runtime (for example Docker or Podman) once, then start Keilbot with one command; the same setup works on every machine below.
+**Containers first (D-011, D-025, D-027, R-45).** Keilbot will ship primarily as a Debian-based container image (ARM64 and x86-64) with a ready compose file. You install a container runtime (for example Docker or Podman) once, then start Keilbot with one command; the same setup works on every machine below. The image is also Amazon ECS ready (Fargate and EC2, non-root, read-only rootfs compatible, HTTP health check, `stdout`/`stderr` logs) with no AWS lock-in.
 
 **Flatpak and Snap (D-026, R-43).** Alongside the container setup, Keilbot will also ship as a Snap package and a Flatpak package for Linux. Snap supports background service operation across reboots on headless 24/7 Linux hosts, servers, and Raspberry Pi; Flatpak targets Linux desktop sessions using standard sandbox portals. Both keep applicants' data local on your machine with no telemetry.
 
@@ -21,7 +21,7 @@ Keilbot will run as a service that is on around the clock and refreshes your lis
 | Raspberry Pi with Linux | cheap, sits in the fraternity house | needs a reliable power supply and network; steps will come |
 | Linux server | a member or the fraternity already has one | steps will come |
 | Windows computer | the house PC that is on anyway | must start the service again after updates and reboots; steps will come |
-| Cloud instance | the fraternity rents a small virtual server it controls | the fraternity is responsible for that server; steps will come |
+| Cloud instance | the fraternity rents a small virtual server or managed container host (including Amazon ECS) it controls | the fraternity is responsible for that host; the Debian container image is Amazon ECS ready (Fargate and EC2, non-root, health check, `stdout`/`stderr` logs, D-027, R-45) with no AWS lock-in; steps will come |
 
 Each fraternity runs its own copy. Applicants' data stays on that machine (`AGENTS.md`, principle 2).
 

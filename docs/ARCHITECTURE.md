@@ -17,7 +17,7 @@ Not designed yet: the stack and structure are decided in M0 (Q-001). The product
 | Fraternity directory (optional, R-19 to R-21) | Public map and list of fraternities that publish a profile from their installation, filters by declared criteria, free rooms; optional central directory server, operator responsible for content; built by outside contributors (D-018) | Opt-in per installation; map tiles and publishing are network access (human gate) |
 
 ## Data storage
-SQLite by default; MySQL/MariaDB or PostgreSQL if the fraternity chooses (D-012). Shipped containers-first as a Debian-based container image with a compose file (D-011, D-025), alongside Flatpak and Snap packages for Linux (D-026, R-43).
+SQLite by default; MySQL/MariaDB or PostgreSQL if the fraternity chooses (D-012). Shipped containers-first as a Debian-based, Amazon ECS-ready container image with a compose file (D-011, D-025, D-027, R-45), alongside Flatpak and Snap packages for Linux (D-026, R-43).
 Applicants' data stays on the owner's machine unless the owner decides otherwise, is versioned with migrations from the first Beta, and is deleted after a configurable period (AGENTS.md 3.1, rule 13).
 
 ## Boundaries
