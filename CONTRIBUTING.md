@@ -16,6 +16,7 @@ Everything starts as an issue with the matching form: **Requirement**, **Proposa
 
 **Pull requests are made by AI agents only** (`AGENTS.md`, path 3, D-008). Work with an AI agent of your choice: it reads `AGENTS.md`, builds the change and opens the pull request; you review its work, submit it and sign off. A pull request whose "Made by" section does not name the agent's tool and model is not merged.
 
+- Requirements, definitions, Keilwart experience and code drops are **issues first**; a pull request that records one comes only after the maintainer accepted the issue (D-019).
 - Link the accepted issue your change builds on. A change for an item that is not accepted yet can be a draft pull request to show the idea; it is not merged before the maintainer accepts the item.
 - Branch from the current default branch; one single-purpose change per pull request; Conventional Commits.
 - Sign off every commit (`git commit -s`) under the Developer Certificate of Origin, as the person who submits it. If an AI agent helped, you are still the author who signs off.
