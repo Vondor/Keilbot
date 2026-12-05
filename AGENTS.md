@@ -15,7 +15,7 @@ This file is the entry point for **every AI agent and contributor** working in t
 | **Anwender:in** (Keilwart, Verbindung) | noch nichts zu installieren; sag uns, was du brauchst | [`docs/INSTALL.md`](docs/INSTALL.md) lesen, Wünsche als Issue "Requirement" |
 | **Ideen, Anforderungen, Definitionen** | Anforderungen, Begriffe, wie der Keilwart bei euch arbeitet ([`docs/KEILWART.md`](docs/KEILWART.md)), Vorschläge, Fragen, Fehler | Issue mit passendem Formular, siehe Schritte unten |
 | **Keilwart**: du bist (oder warst) Keilwart | erzähl deiner KI, was deine Rolle verlangt, was schwer ist und was du vergisst; sie macht daraus Definitionen und Anforderungen | Issue-Formular "Keilwart role", siehe [Keilwart](#keilwart-tell-us-what-your-role-needs) |
-| **Code Drop**: du hast schon ein eigenes Skript, das eure Wohnungsanzeigen aktualisiert | gib es deiner KI; sie beschreibt, was es tut, und macht daraus Anforderungen. Der Code selbst wird nicht übernommen | Issue-Formular "Code drop", siehe [Code drop](#code-drop-share-what-your-own-script-does) |
+| **Code Drop**: du hast schon ein eigenes Skript, das eure Wohnungsanzeigen aktualisiert | **öffentlich:** deine KI legt das Skript (nach Warnung, ohne Passwörter und Namen) in einen eigenen Ordner `code-drops/`; **privat:** sie analysiert es nur bei dir und schlägt Anforderungen als Issues vor | Pull Request nach `code-drops/` oder Issue-Formular "Code drop", siehe [Code drop](#code-drop-share-what-your-own-script-does) |
 | **Grundlagen hinterfragen** | bis Code-Beiträge öffnen, kannst du die Lizenz, die Mission, die Prinzipien und den Technik-Stack in Frage stellen | Issue "Question" mit Titel "Basics: ..." (Lizenz: "Licence: ..."), siehe [Grundlagen](#question-the-basics-open-until-code-contributions-open) |
 | **Szenebegriffe** | ein Wort aus der Verbindungsszene, das KIs nicht kennen (z. B. Korpo, Fux, Bude) | deine KI darf direkt einen Pull Request für [`docs/GLOSSARY.md`](docs/GLOSSARY.md) öffnen, siehe [Szenebegriffe](#scene-terms-fast-lane-for-ai-pull-requests) |
 | **Code und Doku-Dateien** | Merge in `main`: **noch nicht** (frühestens nach dem 13.12.2026, der Maintainer kündigt es an; D-009). Ein eigener Branch oder Draft-Pull-Request mit konkreten Commit-Vorschlägen zu einem Issue ist willkommen, wird aber vor Annahme nicht in `main` gemergt (D-022). Pull Requests kommen nur von KI-Agenten (D-008) | [Pfad 3](#path-3-contribute-code) |
@@ -34,7 +34,7 @@ Schritte für ein Issue:
 | **User** (Keilwart, fraternity) | nothing to install yet; tell us what you need | read [`docs/INSTALL.md`](docs/INSTALL.md), wishes as a "Requirement" issue |
 | **Ideas, requirements, definitions** | requirements, terms, how the Keilwart works in your fraternity ([`docs/KEILWART.md`](docs/KEILWART.md)), proposals, questions, bugs | an issue with the matching form, steps below |
 | **Keilwart**: you are (or were) a Keilwart | tell your AI agent what your role requires, what is hard and what you forget; it turns that into definitions and requirements | issue form "Keilwart role", see [Keilwart](#keilwart-tell-us-what-your-role-needs) |
-| **Code drop**: you already have your own script that updates your room listings | give it to your AI agent; it describes what the script does and turns that into requirements. The code itself is not taken over | issue form "Code drop", see [Code drop](#code-drop-share-what-your-own-script-does) |
+| **Code drop**: you already have your own script that updates your room listings | **public:** your AI agent adds the script (after a warning, without passwords or names) to its own folder in `code-drops/`; **private:** it analyses the script on your computer and only suggests requirements as issues | pull request to `code-drops/`, or issue form "Code drop", see [Code drop](#code-drop-share-what-your-own-script-does) |
 | **Question the basics** | until code contributions open, you can challenge the licence, the mission, the principles and the technology stack | "Question" issue titled "Basics: ..." (for the licence "Licence: ..."), see [Basics](#question-the-basics-open-until-code-contributions-open) |
 | **Scene terms** | a word from the fraternity scene that AIs do not know (for example Korpo, Fux, Bude) | your AI agent may open a pull request to [`docs/GLOSSARY.md`](docs/GLOSSARY.md) directly, see [Scene terms](#scene-terms-fast-lane-for-ai-pull-requests) |
 | **Code and doc files** | merges into `main`: **not yet** (after 13 December 2026 at the earliest; the maintainer announces it; D-009). A separate branch or draft pull request with concrete commit suggestions linked to an issue is welcome, but is not merged into `main` before acceptance (D-022). Pull requests come from AI agents only (D-008) | [Path 3](#path-3-contribute-code) |
@@ -100,7 +100,7 @@ Give the maintainer a direct link to the saved issue or comment. If posting fail
 | A **requirement**: something Keilbot must do, or must never do, seen from a user's side | issue form "Requirement" | `requirement` | `docs/REQUIREMENTS.md`, as `R-<issue number>` |
 | A **proposal**: an approach to solve something (design, technology, workflow) | issue form "Proposal"; a long one also as a pull request adding `docs/proposals/<issue number>-<short-name>.md` | `proposal` | a row in `docs/DECISIONS.md`; the proposal file is marked accepted |
 | A **definition**: what a word means in Keilbot, or a rule of the domain | issue form "Definition" | `definition` | `docs/GLOSSARY.md` for a term; a domain rule goes into section 5 of this file |
-| A **code drop**: what your own listing script does, described by your AI agent | issue form "Code drop" | `requirement` | as for a requirement; see [Code drop](#code-drop-share-what-your-own-script-does) |
+| A **code drop**: your own listing script, public in `code-drops/` or described privately by your AI agent | pull request to `code-drops/<short-topic>/`, or issue form "Code drop" | `requirement` (issue) | analysed by the engineers; see [Code drop](#code-drop-share-what-your-own-script-does) |
 | A **bug** | issue form "Bug report" | `bug` | fixed by a pull request |
 | A **question** | issue form "Question" | `question` | answered in the issue; an answer that decides something also in `docs/DECISIONS.md` |
 | **Code or docs** | a pull request **made by an AI agent** that links an **accepted** issue (a separate branch or draft pull request with concrete commit suggestions may illustrate an open issue without being merged into `main`, D-022; experience contributions still start as issues and code drops go to engineer review, D-019) ([path 3](#path-3-contribute-code)) | see 7.6 | the code; status in `docs/ROADMAP.md` |
@@ -149,18 +149,18 @@ The agent turns the answers into definitions (variations for `docs/KEILWART.md`)
 
 ### Code drop: share what your own script does
 
-Many Keilwarte already have their own scripts that refresh their listings. That knowledge is valuable even while code contributions are closed (owner, D-013). A **code drop** turns such a script into requirements, not into Keilbot code:
+Many Keilwarte already have their own scripts that refresh their listings. That knowledge is valuable even while code contributions are closed (owner, D-013). The contributor chooses one of two ways (owner, D-024):
 
-1. The person gives the script to their AI agent.
-2. The agent reads it and describes **what it does**: the steps, the schedule, the listing sites, how it uses each site (official interface or the normal website), the limits it respects, what breaks often.
-3. The agent writes that as requirement lines ("Keilbot must ...", "Keilbot must never ...") and submits them with the issue form **"Code drop"**, one script per issue.
-4. **Engineer review.** The project's engineers analyse each code drop themselves (owner, D-019): they check the description, decide what becomes requirements, site-adapter knowledge or proposals, and open those items. A code drop is not accepted or declined like an experience contribution, and it never becomes a pull request by the contributor's agent. Requirements that already exist as issues are linked, not repeated.
+**A. Public code drop: the script itself goes into the repository.** The agent opens a pull request that adds the script as it is to its own folder `code-drops/<short-topic>/` (for example `code-drops/listing-refresh-1/`), with a `README.md` saying what it does, which sites it uses and its licence. This is the one kind of code allowed before code contributions open (D-009). Code drops are **legacy code for analysis**: they are not part of Keilbot, are never built, run or imported by it, and are not held to the code rules of section 7; the content check, secret scanning, sign-off and licence headers still apply.
 
-**If you are the AI agent reading someone's script:**
-- Describe behaviour; **never paste the code** into an issue or a pull request. Code is only taken over later, with a compatible licence and the owner's approval (3.1, rule 4).
-- Remove every password, token, cookie, API key, e-mail address, real listing, address, person's name and fraternity name before anything leaves the person's computer (3.1, rules 1 and 2; 7.3). If the script contains secrets, tell the person to change them.
-- Note any step that works around a site's terms, rate limits or anti-bot measures, and say plainly that Keilbot will not do that (3.1, rule 14).
-- Name the script's licence (own code, an open-source licence, or unknown).
+**Before the agent prepares a public drop, it warns the person, in plain words:**
+- Everything in it becomes **public, permanently**: anyone can read and copy it, and it stays in the history even if deleted later.
+- It is published under **AGPL-3.0-or-later**. Only the person's own code, or code under a licence compatible with it, may go in; every file gets an SPDX header with the person's chosen name or handle and the licence. Third-party code needs its origin, licence and the owner's approval (3.1, rule 4).
+- The agent removes every password, token, cookie, API key, e-mail address, real listing, address, person's name and fraternity name first (3.1, rules 1 and 2), and tells the person to change any secret that was in the script.
+
+**B. Private code drop: only suggestions leave the person's computer.** If the person does not want the code to be public, the agent analyses it locally and opens issues with the form **"Code drop"**: what the script does (steps, schedule, listing sites, how it uses each site, limits it respects, what breaks often) as requirement lines ("Keilbot must ...", "Keilbot must never ..."). No code is pasted.
+
+**Engineer review.** The project's engineers analyse every code drop, public or private (D-019): they decide what becomes requirements, site-adapter knowledge or proposals, and open those items. A code drop is not accepted or declined like an experience contribution. In both ways, the agent notes any step that works around a site's terms, rate limits or anti-bot measures and says plainly that Keilbot will not do that (3.1, rule 14).
 
 ### Question the basics (open until code contributions open)
 

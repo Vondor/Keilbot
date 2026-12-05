@@ -1,12 +1,12 @@
 name: Code drop
-description: You already have your own script for updating room listings? Let your AI agent turn what it does into requirements for Keilbot.
+description: Private code drop. Your AI agent analyses your own listing script on your computer and suggests requirements, without publishing the code.
 title: "Code drop: "
 labels: [requirement, needs-decision]
 body:
   - type: markdown
     attributes:
       value: |
-        Read [Code drop](https://github.com/Vondor/Keilbot/blob/main/AGENTS.md#code-drop-share-what-your-own-script-does) first. Give your script to your AI agent; the agent describes **what it does**, and that description goes here. **Do not paste the code itself**, and remove every password, token, cookie, e-mail address, real listing, address, name of a person and name of your fraternity before you submit. The maintainer decides; until then this is a suggestion.
+        Read [Code drop](https://github.com/Vondor/Keilbot/blob/main/AGENTS.md#code-drop-share-what-your-own-script-does) first. This form is the **private** way: your AI agent describes **what your script does**, and only that goes here. **Do not paste the code itself.** If you are fine with the script being public, your agent can instead add it to `code-drops/` by pull request (AGENTS.md, way A). Either way, and remove every password, token, cookie, e-mail address, real listing, address, name of a person and name of your fraternity before you submit. The maintainer decides; until then this is a suggestion.
   - type: textarea
     id: behaviour
     attributes:
