@@ -207,8 +207,9 @@ The owner may delegate merging of pull requests that touch no human gate to the 
 |---|---|
 | Language / core | to be decided (Q-001) |
 | UI | web GUI in the browser, served by the 24/7 service (D-006), built on an API that an Android app reuses after Gold (D-010); framework to be decided (Q-001) |
-| Storage | to be decided (Q-001); versioned migrations from day one |
+| Storage | SQLite, MySQL/MariaDB or PostgreSQL, the fraternity chooses (D-012); versioned migrations from day one, tested on all three; library to be decided (Q-001) |
 | Build and CI | to be decided (Q-001); CI on GitHub Actions |
+| Packaging | containers first: an image plus a compose file for every platform (D-011) |
 | Platforms (input for Q-001) | must run as a 24/7 service on a Raspberry Pi (ARM Linux), a Linux server, Windows and a cloud instance (requirement draft #6) |
 | Translation | German first, then Spanish (Chile), then Eastern European languages, then America (requirement draft #11); the mechanism is decided with Q-001 |
 

@@ -16,6 +16,7 @@ Not designed yet: the stack and structure are decided in M0 (Q-001). The product
 | Screening helper (planned) | Short, explainable summary per application; never decides | Application inbox |
 
 ## Data storage
+SQLite by default; MySQL/MariaDB or PostgreSQL if the fraternity chooses (D-012). Shipped as a container image with a compose file (D-011).
 Applicants' data stays on the owner's machine unless the owner decides otherwise, is versioned with migrations from the first Beta, and is deleted after a configurable period (AGENTS.md 3.1, rule 13).
 
 ## Boundaries
