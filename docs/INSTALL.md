@@ -12,7 +12,7 @@ This is **path 1** in [`AGENTS.md`](../AGENTS.md#which-path-are-you-on): using K
 
 ## Planned targets
 
-Keilbot will run as a service that is on around the clock and refreshes your listings by itself. The planned machines are (requirement draft #6; the stack that makes this possible is decided in Q-001):
+Keilbot will run as a service that is on around the clock and refreshes your listings by itself. The planned machines are (R-6; the stack that makes this possible is decided in Q-001):
 
 | Machine | Typical case | Notes |
 |---|---|---|

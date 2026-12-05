@@ -152,6 +152,8 @@ Many Keilwarte already have their own scripts that refresh their listings. That 
 ### Defining the Keilwart role for your fraternity
 Every fraternity understands the Keilwart's job a little differently. [`docs/KEILWART.md`](docs/KEILWART.md) holds the common core and the known variations. To add how your fraternity does it, open a "Definition" issue and describe the variation without naming your fraternity or any person (7.3).
 
+**Outside Germany?** Fraternities in other countries may recruit new members differently: in Germany it happens through room listings, elsewhere it may not (R-11). If you are from another country, describe in a "Definition" or "Requirement" issue how fraternities there recruit, which language they use and which sites they use, so Keilbot can support your country too.
+
 ## Path 3: contribute code
 
 **Not open yet (owner, D-009).** Until at least 13 December 2026 Keilbot collects ideas, definitions and requirements only (path 2). After that the owner may open code contributions and announces it here and in the README; until then pull requests with code from outside the owner's agent team are not merged. The rules below say how it will work once it is open.
@@ -161,7 +163,7 @@ Every fraternity understands the Keilwart's job a little differently. [`docs/KEI
 1. **Pick an accepted issue.** Code builds on an issue the owner has set to `accepted` (path 2). Code for an item that is not accepted yet is a draft pull request at most and is not merged. No issue yet? Start with path 2.
 2. **Read first:** this whole file, then `docs/DECISIONS.md`, `docs/ROADMAP.md`, `docs/ARCHITECTURE.md`, and for the domain `docs/VISION.md` and `docs/KEILWART.md`.
 3. **Work as section 7 says:** small, single-purpose pull requests; tests; Conventional Commits; the pull request template kept whole, with "Made by" filled in.
-4. **Listing sites:** support for a listing site is a separate, replaceable part (requirement draft #7). Before writing one, check the site's terms, rate limits and whether it offers an official interface (3.1, rule 14), and open a "Proposal" issue first. Every connection to a site is a human gate (3.2).
+4. **Listing sites:** support for a listing site is a separate, replaceable part (R-7). Before writing one, check the site's terms, rate limits and whether it offers an official interface (3.1, rule 14), and open a "Proposal" issue first. Every connection to a site is a human gate (3.2).
 5. **Merging:** only the owner merges pull requests from outside his own agent team (3.2).
 
 **Setup, once path 3 is open:**
@@ -229,7 +231,7 @@ The owner may delegate merging of pull requests that touch no human gate to the 
 ### 3.3 Non-goals
 - No automatic final decisions about applicants; the person decides.
 - No scraping of data about applicants from outside sources (social media, search engines).
-- No hosted multi-user service until the owner decides otherwise: each fraternity runs its own installation, on its own hardware or its own cloud instance; a later sign-in serves the people of that one fraternity (Q-007).
+- No hosted multi-user service until the owner decides otherwise: each fraternity runs its own installation, on its own hardware or its own cloud instance; a later sign-in serves the people of that one fraternity (D-017).
 (Draft, Q-004.)
 
 ## 4. Technology stack (decided)
@@ -241,8 +243,8 @@ The owner may delegate merging of pull requests that touch no human gate to the 
 | Storage | SQLite, MySQL/MariaDB or PostgreSQL, the fraternity chooses (D-012); versioned migrations from day one, tested on all three; library to be decided (Q-001) |
 | Build and CI | to be decided (Q-001); CI on GitHub Actions |
 | Packaging | containers first: an image plus a compose file for every platform (D-011) |
-| Platforms (input for Q-001) | must run as a 24/7 service on a Raspberry Pi (ARM Linux), a Linux server, Windows and a cloud instance (requirement draft #6) |
-| Translation | German first, then Spanish (Chile), then Eastern European languages, then America (requirement draft #11); the mechanism is decided with Q-001 |
+| Platforms (input for Q-001) | must run as a 24/7 service on a Raspberry Pi (ARM Linux), a Linux server, Windows and a cloud instance (R-6) |
+| Translation | German first, then Spanish (Chile), then Eastern European languages, then America (R-11); the mechanism is decided with Q-001 |
 
 ## 5. Domain rules
 - Each installation declares its fraternity's membership criteria (for example men only, women only or mixed; a denomination; political or not) openly; listings show them, and Keilbot compares an application only with them and only with what the applicant wrote (D-005).
