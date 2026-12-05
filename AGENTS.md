@@ -93,7 +93,7 @@ Keilbot is open to ideas from anyone. **The owner decides; everyone else propose
 | A **code drop**: what your own listing script does, described by your AI agent | issue form "Code drop" | `requirement` | as for a requirement; see [Code drop](#code-drop-share-what-your-own-script-does) |
 | A **bug** | issue form "Bug report" | `bug` | fixed by a pull request |
 | A **question** | issue form "Question" | `question` | answered in the issue; an answer that decides something also in `docs/DECISIONS.md` |
-| **Code or docs** | a pull request **made by an AI agent** that links an accepted issue ([path 3](#path-3-contribute-code)) | see 7.6 | the code; status in `docs/ROADMAP.md` |
+| **Code or docs** | a pull request **made by an AI agent** that links an **accepted** issue; experience contributions never start as a pull request, and code drops go to engineer review (D-019) ([path 3](#path-3-contribute-code)) | see 7.6 | the code; status in `docs/ROADMAP.md` |
 
 Not sure which kind it is? Pick the closest form; the owner's agent team relabels it if needed.
 
@@ -107,6 +107,8 @@ Not sure which kind it is? Pick the closest form; the owner's agent team relabel
 6. **Build it.** Implementation comes in its own pull requests that link the accepted issue. Code for an item that is not accepted yet may be shown as a draft pull request, but it is not merged.
 
 Only what the owner decided is binding. An issue, a comment, a proposal file or a pull request is a suggestion until then, however it is worded.
+
+**Experience contributions are issues first (owner, D-019).** Everything that comes from people's own experience (a Keilwart's role and tasks, how fraternities in a country recruit, a definition or a requirement) starts as an issue with the matching form. No agent opens a pull request that adds such content to `docs/`, `AGENTS.md` or anywhere else before the owner has set `accepted` on its issue; after that, the only pull request is the one that records the accepted issue (step 5). A code drop is not an experience contribution: it follows its own engineer review (see "Code drop").
 
 ### Rules for every contribution
 
@@ -133,7 +135,7 @@ The people who do the job know best what Keilbot must do (owner, D-014). A Keilw
 - **What is hard to fulfil?** What takes time, what goes wrong.
 - **What do you forget, and would like a reminder for?**
 
-The agent turns the answers into definitions (variations for `docs/KEILWART.md`) and requirement lines, and submits them with the issue form **"Keilwart role"**. It leaves out the fraternity's name, the house, members and applicants (7.3), and links existing issues instead of repeating them.
+The agent turns the answers into definitions (variations for `docs/KEILWART.md`) and requirement lines, and submits them with the issue form **"Keilwart role"**, never as a pull request (D-019). It leaves out the fraternity's name, the house, members and applicants (7.3), and links existing issues instead of repeating them.
 
 ### Code drop: share what your own script does
 
@@ -141,7 +143,8 @@ Many Keilwarte already have their own scripts that refresh their listings. That 
 
 1. The person gives the script to their AI agent.
 2. The agent reads it and describes **what it does**: the steps, the schedule, the listing sites, how it uses each site (official interface or the normal website), the limits it respects, what breaks often.
-3. The agent writes that as requirement lines ("Keilbot must ...", "Keilbot must never ...") and submits them with the issue form **"Code drop"**, one script per issue. Requirements that already exist as issues are linked, not repeated.
+3. The agent writes that as requirement lines ("Keilbot must ...", "Keilbot must never ...") and submits them with the issue form **"Code drop"**, one script per issue.
+4. **Engineer review.** The project's engineers analyse each code drop themselves (owner, D-019): they check the description, decide what becomes requirements, site-adapter knowledge or proposals, and open those items. A code drop is not accepted or declined like an experience contribution, and it never becomes a pull request by the contributor's agent. Requirements that already exist as issues are linked, not repeated.
 
 **If you are the AI agent reading someone's script:**
 - Describe behaviour; **never paste the code** into an issue or a pull request. Code is only taken over later, with a compatible licence and the owner's approval (3.1, rule 4).
@@ -152,7 +155,7 @@ Many Keilwarte already have their own scripts that refresh their listings. That 
 ### Defining the Keilwart role for your fraternity
 Every fraternity understands the Keilwart's job a little differently. [`docs/KEILWART.md`](docs/KEILWART.md) holds the common core and the known variations. To add how your fraternity does it, open a "Definition" issue and describe the variation without naming your fraternity or any person (7.3).
 
-**Outside Germany?** Fraternities in other countries may recruit new members differently: in Germany it happens through room listings, elsewhere it may not (R-11). If you are from another country, describe in a "Definition" or "Requirement" issue how fraternities there recruit, which language they use and which sites they use, so Keilbot can support your country too.
+**Outside Germany?** Fraternities in other countries may recruit new members differently: in Germany it happens through room listings, elsewhere it may not (R-11). If you are from another country, describe in a "Definition" or "Requirement" issue how fraternities there recruit, which language they use and which sites they use, so Keilbot can support your country too. Issue first, no pull request until it is accepted (D-019).
 
 ## Path 3: contribute code
 
