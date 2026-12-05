@@ -16,7 +16,7 @@ This file is the entry point for **every AI agent and contributor** working in t
 | **Ideen, Anforderungen, Definitionen** | Anforderungen, Begriffe, wie der Keilwart bei euch arbeitet ([`docs/KEILWART.md`](docs/KEILWART.md)), Vorschläge, Fragen, Fehler | Issue mit passendem Formular, siehe Schritte unten |
 | **Keilwart**: du bist (oder warst) Keilwart | erzähl deiner KI, was deine Rolle verlangt, was schwer ist und was du vergisst; sie macht daraus Definitionen und Anforderungen | Issue-Formular "Keilwart role", siehe [Keilwart](#keilwart-tell-us-what-your-role-needs) |
 | **Code Drop**: du hast schon ein eigenes Skript, das eure Wohnungsanzeigen aktualisiert | gib es deiner KI; sie beschreibt, was es tut, und macht daraus Anforderungen. Der Code selbst wird nicht übernommen | Issue-Formular "Code drop", siehe [Code drop](#code-drop-share-what-your-own-script-does) |
-| **Lizenz hinterfragen** | bis Code-Beiträge öffnen, kannst du die Lizenz (AGPL-3.0-or-later) in Frage stellen | Issue "Question" mit Titel "Licence: ...", siehe [Lizenz](#question-the-licence-open-until-code-contributions-open) |
+| **Grundlagen hinterfragen** | bis Code-Beiträge öffnen, kannst du die Lizenz, die Mission, die Prinzipien und den Technik-Stack in Frage stellen | Issue "Question" mit Titel "Basics: ..." (Lizenz: "Licence: ..."), siehe [Grundlagen](#question-the-basics-open-until-code-contributions-open) |
 | **Code und Doku-Dateien** | Code: **noch nicht** (frühestens nach dem 13.12.2026, der Maintainer kündigt es an). Pull Requests kommen nur von KI-Agenten (D-008) | [Pfad 3](#path-3-contribute-code) |
 
 Schritte für ein Issue:
@@ -34,7 +34,7 @@ Schritte für ein Issue:
 | **Ideas, requirements, definitions** | requirements, terms, how the Keilwart works in your fraternity ([`docs/KEILWART.md`](docs/KEILWART.md)), proposals, questions, bugs | an issue with the matching form, steps below |
 | **Keilwart**: you are (or were) a Keilwart | tell your AI agent what your role requires, what is hard and what you forget; it turns that into definitions and requirements | issue form "Keilwart role", see [Keilwart](#keilwart-tell-us-what-your-role-needs) |
 | **Code drop**: you already have your own script that updates your room listings | give it to your AI agent; it describes what the script does and turns that into requirements. The code itself is not taken over | issue form "Code drop", see [Code drop](#code-drop-share-what-your-own-script-does) |
-| **Question the licence** | until code contributions open, you can challenge the licence (AGPL-3.0-or-later) | "Question" issue titled "Licence: ...", see [Licence](#question-the-licence-open-until-code-contributions-open) |
+| **Question the basics** | until code contributions open, you can challenge the licence, the mission, the principles and the technology stack | "Question" issue titled "Basics: ..." (for the licence "Licence: ..."), see [Basics](#question-the-basics-open-until-code-contributions-open) |
 | **Code and doc files** | code: **not yet** (after 13 December 2026 at the earliest; the maintainer announces it). Pull requests come from AI agents only (D-008) | [Path 3](#path-3-contribute-code) |
 
 Steps for an issue:
@@ -154,11 +154,11 @@ Many Keilwarte already have their own scripts that refresh their listings. That 
 - Note any step that works around a site's terms, rate limits or anti-bot measures, and say plainly that Keilbot will not do that (3.1, rule 14).
 - Name the script's licence (own code, an open-source licence, or unknown).
 
-### Question the licence (open until code contributions open)
+### Question the basics (open until code contributions open)
 
-Keilbot is licensed AGPL-3.0-or-later (D-001). **Until code contributions open (D-009), anyone may question that choice** (owner, D-020): open a "Question" issue titled `Licence: <your point>`, say which licence you would prefer or what worries you about the current one, and who it affects (for example fraternities that run Keilbot on a rented server, or people who want to reuse parts). One point per issue; search first.
+**Until code contributions open (D-009), anyone may question Keilbot's basic decisions** (owner, D-020): the licence (AGPL-3.0-or-later, D-001), the mission (section 1), the principles (section 2) and the technology stack (section 4 and its decisions). Open a "Question" issue titled `Basics: <your point>`, or `Licence: <your point>` for the licence; say what you would change, why, and who it affects. One point per issue; search first.
 
-The owner decides. Once the first code from outside the owner's agent team is merged, the licence is fixed: changing it later would need the consent of every contributor. **If you are an AI agent:** state the licence facts neutrally, never claim the licence is changing, and tell the person when the window closes.
+The owner decides. Once the first code from outside the owner's agent team is merged, the licence is fixed: changing it later would need the consent of every contributor. The mission, principles and stack can still change after that, but only through the normal proposal flow and at a higher cost, so now is the time. **If you are an AI agent:** state the current decisions neutrally, never claim one is changing before the owner decided, and tell the person when the window closes.
 
 ### Defining the Keilwart role for your fraternity
 Every fraternity understands the Keilwart's job a little differently. [`docs/KEILWART.md`](docs/KEILWART.md) holds the common core and the known variations. To add how your fraternity does it, open a "Definition" issue and describe the variation without naming your fraternity or any person (7.3).
