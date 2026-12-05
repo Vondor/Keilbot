@@ -8,6 +8,7 @@ Compatible with AGPL-3.0-or-later: MIT, BSD-2-Clause, BSD-3-Clause, Apache-2.0, 
 ## Direct dependencies
 | Name | Version | Licence | Why | Approved (Q-n / D-n) |
 |---|---|---|---|---|
+| `anthropic` (Python SDK), CI only: the optional AI content review | 2.17.0 | Apache-2.0 | Calls Claude for the advisory review (D-004); installed only in that CI job, never part of Keilbot | pending: owner, D-004 pull request |
 
 ## Code adapted from other projects
 | File | Origin | Licence | Copyright | Approved |

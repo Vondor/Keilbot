@@ -1,0 +1,87 @@
+# Keilbot content check: blocked terms
+#
+# WARNING: this file lists slurs and abusive phrases so that the check can
+# find them. It exists only for that purpose and is never shown to users.
+# The check skips this directory.
+#
+# Format: one rule per line, "<category> <regular expression>".
+# Text is normalised before matching: lower case, NFKC, ä->ae, ö->oe, ü->ue,
+# ß->ss, and a second pass with digits and symbols read as letters
+# (0->o, 1->i, 3->e, 4->a, 5->s, 7->t, @->a, $->s, !->i). Write patterns in
+# that normalised form.
+#
+# Only list terms whose ordinary use is abusive. A word with a common harmless
+# meaning (a country, a database, an idiom, a technical term) does not belong
+# here: the optional AI review catches context, this list must not block
+# legitimate contributors. Every change needs a reason in the pull request.
+
+# English: racism and antisemitism
+racism        \bnigg(?:er|ers|a|as|ah|az)\b
+racism        \bsand ?nigg\w*
+racism        \bspics?\b
+racism        \bkikes?\b
+racism        \bwetbacks?\b
+racism        \bgooks?\b
+racism        \bragheads?\b
+racism        \bporch ?monkeys?\b
+racism        \bjungle ?bunn(?:y|ies)\b
+racism        \bbeaners?\b
+racism        \bpakis\b
+racism        \bholohoax\b
+racism        \bgas the jews\b
+racism        \bheil hitler\b
+racism        \bsieg heil\b
+racism        \bwhite power\b
+racism        \bgo back to (?:your|ur) (?:own )?country\b
+
+# English: sexism, homophobia, transphobia, ableism
+sexism        \bsluts?\b
+sexism        \bwhores?\b
+sexism        \bcunts?\b
+sexism        \bfeminazis?\b
+homophobia    \bfagg?ots?\b
+transphobia   \btrann(?:y|ies)\b
+transphobia   \bshemales?\b
+ableism       \bretards?\b
+ableism       \bretarded\b
+
+# English: harassment and threats
+harassment    \bkill (?:your ?self|yourselves|urself)\b
+harassment    \bkys\b
+harassment    \bi(?:'ll| will| am going to|'m going to|m gonna|'m gonna) (?:kill|rape|find) you\b
+harassment    \bhope you (?:die|get raped)\b
+
+# Deutsch: Rassismus und Antisemitismus
+racism        \bneger\w*
+racism        \bkana(?:k|ck)e\w*
+racism        \bzigeuner\w*
+racism        \bkuemmeltuerke\w*
+racism        \bschlitzaugen?\b
+racism        \bmohrenkopf\w*
+racism        \bpolacken?\b
+racism        \bkameltreiber\w*
+racism        \bmusel(?:mann|maenner|manen)\b
+racism        \bjudensau\w*
+racism        \bjudenschwein\w*
+racism        \bjuden raus\b
+racism        \bauslaender raus\b
+racism        \bdeutschland den deutschen\b
+racism        \bumvolkung\b
+racism        \bab ins gas\b
+
+# Deutsch: Sexismus, Homo- und Transfeindlichkeit, Ableismus
+sexism        \bschlampen?\b
+sexism        \bfotzen?\b
+sexism        \bhuren?\b
+sexism        \bhurensohn\w*
+homophobia    \bschwuchtel\w*
+homophobia    \bkampflesben?\b
+transphobia   \btransen?\b
+ableism       \bspast(?:i|is|en)?\b
+ableism       \bmongoloid\w*
+ableism       \bbehindis?\b
+
+# Deutsch: Belästigung und Drohungen
+harassment    \bbring(?:t)? (?:dich|euch) um\b
+harassment    \bich (?:bring|bringe|toete) dich um\b
+harassment    \bgeh(?:t)? (?:doch )?zurueck in (?:dein|euer)(?: eigenes)? land\b

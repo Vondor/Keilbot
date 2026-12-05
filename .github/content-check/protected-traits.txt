@@ -1,0 +1,53 @@
+# Keilbot content check: protected characteristics in code
+#
+# AGENTS.md 3.1 rule 12: screening never uses or infers characteristics that
+# anti-discrimination law protects (in Germany the AGG: origin, gender,
+# religion or belief, disability, age, sexual identity). This list finds
+# identifiers in source code that name such a characteristic, or an obvious
+# stand-in for one (native language for origin, birth date for age).
+#
+# It only looks at source code: not at Markdown or text files, not at
+# docs/, and not at comment lines. A hit fails the check. Where the use is
+# legitimate (for example code that deletes such a field, or a test proving
+# it is ignored), add "content-check: allow <reason>" on the same line; the
+# reviewer sees the reason in the diff.
+#
+# Format: "<trait> <regular expression>". Identifiers are split at camelCase
+# and lower-cased first, so "applicantGender" is read as "applicant_gender";
+# umlauts are written ae, oe, ue, ss.
+
+origin        nationalit(?:y|ies|aet)
+origin        ethnic
+origin        ethnie
+origin        herkunft
+origin        staatsangehoerigkeit
+origin        citizenship
+origin        migrationshintergrund
+origin        hautfarbe
+origin        skin_?colou?r
+origin        (?<![a-z])race(?![a-z])(?![ _-]?conditions?)
+origin        native_?language
+origin        mother_?tongue
+origin        muttersprache
+religion      religio
+religion      konfession
+religion      weltanschauung
+gender        (?<![a-z])genders?(?![a-z])
+gender        geschlecht
+gender        (?<![a-z])sex(?![a-z])
+gender        pregnan
+gender        schwanger
+sexual        sexual_?orientation
+sexual        sexuelle_?orientierung
+# A bare "age" is too often the age of a message or a cache entry, so only
+# a person's age is matched here; birth dates catch the rest.
+age           (?:applicant|person|people|tenant|user|candidate|bewerber\w*|mieter\w*|interessent\w*|nutzer\w*)_?(?:age|alter)(?![a-z])
+age           lebensalter
+age           birth_?(?:date|day|year)
+age           date_?of_?birth
+age           (?<![a-z])dob(?![a-z])
+age           geburts(?:datum|jahr|tag)
+disability    disabilit
+disability    behinderung
+disability    schwerbehindert
+disability    handicap
