@@ -231,7 +231,7 @@ The owner may delegate merging of pull requests that touch no human gate to the 
 ### 3.3 Non-goals
 - No automatic final decisions about applicants; the person decides.
 - No scraping of data about applicants from outside sources (social media, search engines).
-- No hosted multi-user service until the owner decides otherwise: each fraternity runs its own installation, on its own hardware or its own cloud instance; a later sign-in serves the people of that one fraternity (D-017).
+- No hosted multi-user service until the owner decides otherwise: each fraternity runs its own installation, on its own hardware or its own cloud instance; a later sign-in serves the people of that one fraternity (D-017). One exception: the optional fraternity directory (D-018), which holds only what fraternities choose to publish; whoever runs a directory server is responsible for it.
 (Draft, Q-004.)
 
 ## 4. Technology stack (decided)
