@@ -1,0 +1,51 @@
+name: Proposal
+description: An approach to solve something - a design, a technology, a workflow.
+labels: [proposal, needs-decision]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read [How to add something](https://github.com/Vondor/Keilbot/blob/main/AGENTS.md#start-here-how-to-add-something) first. One item per issue. Examples must be invented: never a real applicant, listing, address, platform account or company. The maintainer decides; until then this is a suggestion.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Which problem does it solve?
+      description: Link the requirement (#issue) where there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: approach
+    attributes:
+      label: The approach
+      description: A long proposal can also go into docs/proposals/ by pull request (see the README there).
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks for privacy, fairness to applicants and platform terms
+    validations:
+      required: true
+  - type: checkboxes
+    id: gates
+    attributes:
+      label: Human gates it would touch (AGENTS.md 3.2)
+      options:
+        - label: A new or changed dependency
+        - label: A change to stored user data (migration)
+        - label: Credentials, cryptography or connections to outside services
+        - label: Code from another project
+        - label: Licence, mission, principles or boundaries
+  - type: input
+    id: made-by
+    attributes:
+      label: "If an AI wrote this issue: tool and model"
+      description: 'Leave empty if you wrote it yourself. Otherwise name the tool and the model, for example "Example Assistant (model-name 1.2)". Issues from the project''s outside AI reviewers also get the label `outside-review` (AGENTS.md 7.4).'
+    validations:
+      required: false

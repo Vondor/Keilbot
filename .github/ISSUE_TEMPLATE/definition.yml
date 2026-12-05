@@ -1,0 +1,40 @@
+name: Definition
+description: What a word means in Keilbot, or a rule of the domain.
+labels: [definition, needs-decision]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read [How to add something](https://github.com/Vondor/Keilbot/blob/main/AGENTS.md#start-here-how-to-add-something) first. One item per issue. Examples must be invented: never a real applicant, listing, address, platform account or company. The maintainer decides; until then this is a suggestion.
+  - type: input
+    id: term
+    attributes:
+      label: Term (internal, in English)
+    validations:
+      required: true
+  - type: input
+    id: user-word
+    attributes:
+      label: Word users see (German)
+    validations:
+      required: false
+  - type: textarea
+    id: meaning
+    attributes:
+      label: Proposed meaning
+      description: One or two plain sentences. For a domain rule, the rule and why.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Invented examples, and where the term is used
+    validations:
+      required: false
+  - type: input
+    id: made-by
+    attributes:
+      label: "If an AI wrote this issue: tool and model"
+      description: 'Leave empty if you wrote it yourself. Otherwise name the tool and the model, for example "Example Assistant (model-name 1.2)". Issues from the project''s outside AI reviewers also get the label `outside-review` (AGENTS.md 7.4).'
+    validations:
+      required: false

@@ -9,7 +9,7 @@ One row per decision. Numbers are handed out by the coordinator and never reused
 | D-000 | 2026-12-05 | The product is called Keilbot. | Name of the repository the owner created. | owner, repository |
 | D-001 | 2026-12-05 | Licence: AGPL-3.0-or-later for code and docs. | Owner chose it; it also covers running Keilbot as a hosted service. | owner, setup PR |
 | D-002 | 2026-12-05 | Repository follows the team's product standard: this file set, CI with sign-off and REUSE checks, standard labels and repository settings. | Owner asked for the project standards. | owner, setup PR |
-| D-003 | Reserved | spare number: the coordinator hands it out; the PR that records the decision replaces this row | | |
+| D-003 | 2026-12-05 | Open contribution model: anyone (people and their AI agents) proposes requirements, proposals, definitions, bugs and questions as issues with the matching form; only the owner, as maintainer, accepts or declines them; accepted items are recorded in `docs/REQUIREMENTS.md`, `docs/DECISIONS.md`, `docs/GLOSSARY.md` or `AGENTS.md` section 5 (AGENTS.md, "Start here"). | The owner wants many people to add requirements, approaches and definitions while he makes the decisions. | owner, project thread; made by Claude (Opus 5.5) |
 | D-004 | Reserved | spare number: the coordinator hands it out; the PR that records the decision replaces this row | | |
 | D-005 | Reserved | spare number: the coordinator hands it out; the PR that records the decision replaces this row | | |
 | D-006 | Reserved | spare number: the coordinator hands it out; the PR that records the decision replaces this row | | |
