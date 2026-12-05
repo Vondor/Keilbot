@@ -10,14 +10,15 @@ A fraternity house usually has several rooms, often free at the same time around
 
 ## What Keilbot does
 
-1. **One overview.** The Keilwart sees every listing of the house and every application for each listing in one view (draft #4).
+1. **One overview, in the browser.** Keilbot has a web GUI (D-006): the Keilwart opens it in a browser on a phone or computer and sees every listing of the house and every application for each listing in one view (draft #4).
 2. **Listings stay up to date by themselves.** A service that runs around the clock refreshes or reposts the listings on the schedule the Keilwart sets and collects new applications (draft #5).
 3. **On the fraternity's own machine.** The service runs on a Raspberry Pi with Linux, a normal Linux server, a Windows computer, or a cloud instance the fraternity rents and controls. Each fraternity runs its own copy (draft #6).
 4. **Any listing site.** Every fraternity uses different sites: WG-Gesucht, ImmoScout24, or sites nobody has thought of yet. Each site is a replaceable part (an adapter), so new ones can be added without touching the rest (draft #7).
 5. **Later: sign-in per fraternity.** A later version adds accounts with username and password, so several people of one fraternity can use the same installation (draft #8).
-6. **Per-country support.** Fraternities search locally, so Keilbot comes in each country's language, with its listing sites and local rules: Germany first, then Chile, then Eastern Europe, then America (draft #11).
-7. **Erasmus exchange.** Houses can offer rooms to exchange students and members can apply for a room in a fraternity house abroad (draft #12).
-8. **Handing over the role** when the Keilwart changes (draft #9; the AI's suggestion, not in the owner's description).
+6. **Android app, after the first full release.** An app controls the same features as the web GUI, through the same interface (D-010).
+7. **Per-country support.** Fraternities search locally, so Keilbot comes in each country's language, with its listing sites and local rules: Germany first, then Chile, then Eastern Europe, then America (draft #11).
+8. **Erasmus exchange.** Houses can offer rooms to exchange students and members can apply for a room in a fraternity house abroad (draft #12).
+9. **Handing over the role** when the Keilwart changes (draft #9; the AI's suggestion, not in the owner's description).
 
 Fraternities differ: men only, women only or mixed; religious, political or neither. Every kind is legitimate, and each installation states its own membership criteria openly (D-005).
 
