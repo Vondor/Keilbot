@@ -15,7 +15,7 @@ An application for the Keilwart of a student fraternity: every room listing and 
 **Three ways in** ([`AGENTS.md`, "Which path are you on?"](AGENTS.md#which-path-are-you-on)):
 
 1. **Use it** for your fraternity: [`docs/INSTALL.md`](docs/INSTALL.md) (nothing to install yet).
-2. **Shape it**: requirements, definitions such as [the Keilwart role](docs/KEILWART.md), proposals and bugs as issues: [`AGENTS.md`, "Start here"](AGENTS.md#start-here-how-to-add-something).
+2. **Shape it**: requirements, definitions such as [the Keilwart role](docs/KEILWART.md), proposals and bugs as issues: [`AGENTS.md`, "Start here"](AGENTS.md#start-here-how-to-add-something). Already have your own listing script? Let your AI agent turn it into requirements: [code drop](AGENTS.md#code-drop-share-what-your-own-script-does).
 3. **Write code** (not open yet, see above) through an AI agent that follows [`AGENTS.md`](AGENTS.md#path-3-contribute-code); pull requests come from agents only.
 
 - Rules for every contributor, human or AI: [`AGENTS.md`](AGENTS.md)
