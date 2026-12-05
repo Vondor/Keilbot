@@ -281,6 +281,8 @@ The owner may delegate merging of pull requests that touch no human gate to the 
 
 ## 7. How to work here
 
+Use the [Duz-comment convention](docs/GLOSSARY.md#project-language) in German project comments, including issues and pull request reviews. Address each reader directly with *du*, *dir* and *dein*.
+
 1. Read this file, `docs/GLOSSARY.md` and the three docs above. Pick one roadmap item; keep pull requests **small and single-purpose**.
 2. Conventional Commits that explain **why**. **Open the pull request as soon as the code passes locally** (as a draft if docs are missing).
 3. **Personal data and examples.** Which services a person uses is personal data: never name who uses what. Examples, tests and docs use invented names only, never a real brand, shop, bank or company.

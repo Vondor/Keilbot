@@ -17,6 +17,10 @@ To propose a new term or a change, open a "Definition" issue (`AGENTS.md`, "Star
 | Anzeigenportal | listing site | A website where listings are published, for example WG-Gesucht or ImmoScout24. | owner, D-007 |
 | Zusammenfassung | screening summary | Keilbot's short, explainable summary of one application; a suggestion, never a decision. | setup (D-002) |
 
+### Project language
+
+**Duz-comment** is the Keilbot convention of addressing each reader as *du* in German project comments. For example, “Wie würdest du das lösen?”
+
 ## 2. Scene terms (Szenebegriffe)
 
 Words of the student-fraternity scene that AI models often do not know or misread. German term first, English meaning. Usage differs between fraternities, umbrella organisations and regions; say where a word is used and keep each meaning neutral.
