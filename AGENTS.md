@@ -210,7 +210,7 @@ The owner may delegate merging of pull requests that touch no human gate to the 
 | Storage | to be decided (Q-001); versioned migrations from day one |
 | Build and CI | to be decided (Q-001); CI on GitHub Actions |
 | Platforms (input for Q-001) | must run as a 24/7 service on a Raspberry Pi (ARM Linux), a Linux server, Windows and a cloud instance (requirement draft #6) |
-| Translation | German first; to be decided whether more languages are needed (Q-001) |
+| Translation | German first, then Spanish (Chile), then Eastern European languages, then America (requirement draft #11); the mechanism is decided with Q-001 |
 
 ## 5. Domain rules
 - Each installation declares its fraternity's membership criteria (for example men only, women only or mixed; a denomination; political or not) openly; listings show them, and Keilbot compares an application only with them and only with what the applicant wrote (D-005).
