@@ -87,6 +87,8 @@ This is **path 2**: requirements, definitions, proposals, questions and bugs. Co
 
 Keilbot is open to ideas from anyone. **The owner decides; everyone else proposes**: people, and the AI agents working for them. Nothing becomes part of Keilbot's plan until the owner has accepted it, and every accepted item is written down where the next person or agent will look for it (D-003).
 
+**Architecture decisions, 12–13 December 2026.** The maintainer will decide the architecture questions that are ready during this window. Until the maintainer explicitly accepts a point, keep it open for feedback, including when nobody objects. If only part of a proposal is accepted, record that part and leave the remaining choices open. Code contributions open only when the maintainer announces them (D-009).
+
 **Record ideas discussed in chat.** Whenever you propose a concrete Keilbot idea or discuss one with the maintainer, record it as a proposal on GitHub in the same turn. Search first. Add new information to the relevant issue, or use the matching issue form if there is no existing issue. If the idea is already recorded accurately, link to it. When the maintainer decides, record the outcome and any agreed acceptance criteria on that issue before moving to the next question. Leave undecided options open. Follow the privacy and attribution rules below.
 
 Give the maintainer a direct link to the saved issue or comment. If posting fails, keep the draft and say that it still needs to be posted.
