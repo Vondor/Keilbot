@@ -18,5 +18,6 @@ Everything starts as an issue with the matching form: **Requirement**, **Proposa
 - Fill in the pull request template completely, including the whole "Human gates" list.
 - Run the formatter, linter and tests before you push. Never commit secrets.
 - Only the maintainer merges pull requests from outside the maintainer's own agent team.
+- A content check keeps abusive wording and screening logic based on protected characteristics out of Keilbot. If it catches something legitimate, see [`.github/content-check/README.md`](.github/content-check/README.md).
 
 Issues and pull requests are written in English or German. Planning an integration with closed-source software or a listing platform? Open a Proposal first, so you do not spend time on work that cannot be merged.

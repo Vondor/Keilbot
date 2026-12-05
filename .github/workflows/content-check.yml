@@ -1,0 +1,131 @@
+# Content check: keeps racism, sexism, harassment and discriminatory screening
+# logic out of Keilbot. How it works and what to do about a false positive:
+# .github/content-check/README.md. Keep the job names stable; required checks
+# in the repository settings refer to them by name.
+name: Content check
+on:
+  pull_request:
+  push:
+    branches: [main]
+  issues:
+    types: [opened, edited]
+  issue_comment:
+    types: [created, edited]
+  # Only for the optional AI review. It runs the default branch's code and
+  # reads the pull request through the API; it never checks out or runs the
+  # pull request's code.
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+jobs:
+  changes:
+    name: Content check
+    if: github.event_name == 'pull_request' || github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the change
+        uses: actions/checkout@v5
+        with:
+          path: change
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      # The rules come from the base branch, so a pull request cannot switch
+      # off the check that reviews it. A change to the rules takes effect once
+      # it is merged.
+      - name: Check out the rules from the base branch
+        if: github.event_name == 'pull_request'
+        uses: actions/checkout@v5
+        with:
+          path: rules
+          ref: ${{ github.event.pull_request.base.sha }}
+      - name: Self-test of the check
+        working-directory: change
+        run: python3 -m unittest discover -s .github/content-check -v
+      - name: Check what the change adds
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          checker=rules/.github/content-check/check_terms.py
+          if [ ! -f "$checker" ]; then
+            echo "::warning title=Content check::The base branch has no content check yet; using the one in this change."
+            checker=change/.github/content-check/check_terms.py
+          fi
+          python3 "$checker" diff --repo change --base "$BASE" --head "$HEAD"
+      - name: Check every file on main
+        if: github.event_name == 'push'
+        run: python3 change/.github/content-check/check_terms.py files --repo change
+
+  text:
+    name: Content check (issue and PR text)
+    if: >-
+      github.event_name == 'issues' || github.event_name == 'issue_comment' ||
+      github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    steps:
+      - name: Check out the rules from the default branch
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.base.sha || github.event.repository.default_branch }}
+      - name: Check the text
+        id: check
+        run: |
+          checker=.github/content-check/check_terms.py
+          if [ ! -f "$checker" ]; then
+            echo "::warning title=Content check::No content check on the base branch yet."
+            exit 0
+          fi
+          python3 "$checker" event --event "$GITHUB_EVENT_PATH"
+      # Flags the item for the maintainer. It posts no comment, so abusive
+      # text is not repeated, and it deletes nothing.
+      - name: Label for moderation
+        if: failure() && steps.check.outcome == 'failure'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number || github.event.pull_request.number }}
+        run: |
+          gh label create needs-moderation --repo "$GITHUB_REPOSITORY" --color B60205 \
+            --description "Content check found abusive or discriminatory wording; the maintainer reviews it" 2>/dev/null || true
+          gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$NUMBER/labels" -f "labels[]=needs-moderation" >/dev/null
+
+  ai-review:
+    name: Content review (AI, optional)
+    if: github.event_name == 'pull_request_target'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    env:
+      HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+    steps:
+      - name: Skip without an API key
+        if: env.HAS_KEY != 'true'
+        run: echo "No ANTHROPIC_API_KEY secret; the optional AI review is off."
+      - name: Check out the default branch (never the pull request)
+        if: env.HAS_KEY == 'true'
+        uses: actions/checkout@v5
+      - name: Install the Anthropic SDK
+        if: env.HAS_KEY == 'true'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --quiet anthropic==2.17.0
+      - name: Review the pull request
+        if: env.HAS_KEY == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          CONTENT_REVIEW_MODEL: ${{ vars.CONTENT_REVIEW_MODEL }}
+        run: |
+          if [ ! -f .github/content-check/ai_review.py ]; then
+            echo "No AI review on the default branch yet."
+            exit 0
+          fi
+          "$RUNNER_TEMP/venv/bin/python" .github/content-check/ai_review.py
