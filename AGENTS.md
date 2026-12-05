@@ -206,7 +206,7 @@ The owner may delegate merging of pull requests that touch no human gate to the 
 | Area | Decision |
 |---|---|
 | Language / core | to be decided (Q-001) |
-| UI | to be decided (Q-001) |
+| UI | web GUI in the browser, served by the 24/7 service (D-006); framework to be decided (Q-001) |
 | Storage | to be decided (Q-001); versioned migrations from day one |
 | Build and CI | to be decided (Q-001); CI on GitHub Actions |
 | Platforms (input for Q-001) | must run as a 24/7 service on a Raspberry Pi (ARM Linux), a Linux server, Windows and a cloud instance (requirement draft #6) |

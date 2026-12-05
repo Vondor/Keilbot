@@ -10,7 +10,7 @@ A fraternity house usually has several rooms, often free at the same time around
 
 ## What Keilbot does
 
-1. **One overview.** The Keilwart sees every listing of the house and every application for each listing in one view (draft #4).
+1. **One overview, in the browser.** Keilbot has a web GUI (D-006): the Keilwart opens it in a browser on a phone or computer and sees every listing of the house and every application for each listing in one view (draft #4).
 2. **Listings stay up to date by themselves.** A service that runs around the clock refreshes or reposts the listings on the schedule the Keilwart sets and collects new applications (draft #5).
 3. **On the fraternity's own machine.** The service runs on a Raspberry Pi with Linux, a normal Linux server, a Windows computer, or a cloud instance the fraternity rents and controls. Each fraternity runs its own copy (draft #6).
 4. **Any listing site.** Every fraternity uses different sites: WG-Gesucht, ImmoScout24, or sites nobody has thought of yet. Each site is a replaceable part (an adapter), so new ones can be added without touching the rest (draft #7).
