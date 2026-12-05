@@ -10,7 +10,7 @@ body:
     id: who
     attributes:
       label: Who needs this?
-      description: For example the person who lets a room, or an applicant.
+      description: For example the Keilwart, the member who runs the installation, or an applicant.
     validations:
       required: true
   - type: textarea

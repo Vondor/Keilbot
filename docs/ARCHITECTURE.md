@@ -3,12 +3,15 @@
 <!-- Keep this current with every structural change; agents read it before planning. -->
 
 ## Overview
-Not designed yet: the stack and structure are decided in M0 (Q-001). The expected parts are a listing updater (refreshes or reposts the owner's room listings), an application inbox (collects applications for a listing) and a screening helper (summarises each application for the owner, who decides).
+Not designed yet: the stack and structure are decided in M0 (Q-001). The product direction is D-004 (`docs/VISION.md`). Keilbot runs as a 24/7 service on the fraternity's own machine (Raspberry Pi, Linux server, Windows or a cloud instance, #6). The expected parts are a listing updater, site adapters (one per listing site), an application inbox, an overview for the Keilwart, a screening helper and, later, accounts.
 
 ## Components
 | Component | Responsibility | Depends on |
 |---|---|---|
-| Listing updater (planned) | Refresh or repost the owner's listings on the platforms the owner uses | Platform access (human gate: outside services) |
+| Listing updater (planned, #5) | Refresh or repost the Keilwart's listings on schedule, as a service that runs around the clock | Site adapters |
+| Site adapters (planned, #7) | One replaceable part per listing site (WG-Gesucht, ImmoScout24, others later) behind one common interface; a broken adapter does not stop the others | Site access (human gate: outside services; plugin interface) |
+| Overview (planned, #4) | All listings and all applications of the house in one view | Application inbox |
+| Accounts (later, #8) | Sign-in with username and password for the people of one fraternity | Human gate: credentials and cryptography |
 | Application inbox (planned) | Collect applications per listing in one place | Listing updater |
 | Screening helper (planned) | Short, explainable summary per application; never decides | Application inbox |
 

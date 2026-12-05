@@ -1,13 +1,18 @@
 # Keilbot
 
-Eine Anwendung, um Zimmeranzeigen automatisiert zu aktualisieren und Bewerbungen zu sichten.
+Eine Anwendung für Keilwarte von Studentenverbindungen: alle Zimmeranzeigen und Bewerbungen des Hauses in einer Übersicht, und die Anzeigen werden rund um die Uhr automatisch aktualisiert.
 
-An application that keeps room listings up to date automatically and helps sort incoming applications. The person who lets the room always makes the decision; Keilbot only prepares it.
+An application for the Keilwart of a student fraternity: every room listing and every application of the house in one overview, with listings kept up to date automatically by a service on the fraternity's own Raspberry Pi, Linux server, Windows computer or cloud instance. The Keilwart always decides; Keilbot only prepares. More: [`docs/VISION.md`](docs/VISION.md).
 
 **Status:** Alpha, project setup (M0). Nothing to install yet.
 
+**Three ways in** ([`AGENTS.md`, "Which path are you on?"](AGENTS.md#which-path-are-you-on)):
+
+1. **Use it** for your fraternity: [`docs/INSTALL.md`](docs/INSTALL.md) (nothing to install yet).
+2. **Shape it**: requirements, definitions such as [the Keilwart role](docs/KEILWART.md), proposals and bugs as issues: [`AGENTS.md`, "Start here"](AGENTS.md#start-here-how-to-add-something).
+3. **Write code** through an AI agent that follows [`AGENTS.md`](AGENTS.md#path-3-contribute-code); pull requests come from agents only.
+
 - Rules for every contributor, human or AI: [`AGENTS.md`](AGENTS.md)
-- **Have an idea, a requirement or a definition?** Open an issue with the matching form; how it gets decided: [`AGENTS.md`, "Start here"](AGENTS.md#start-here-how-to-add-something)
 - Contributing: [`CONTRIBUTING.md`](CONTRIBUTING.md)
 - Accepted requirements: [`docs/REQUIREMENTS.md`](docs/REQUIREMENTS.md)
 - Roadmap and decisions: [`docs/ROADMAP.md`](docs/ROADMAP.md), [`docs/DECISIONS.md`](docs/DECISIONS.md)
