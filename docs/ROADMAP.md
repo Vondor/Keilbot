@@ -3,7 +3,6 @@
 | Milestone | Goal | Stage | Status |
 |---|---|---|---|
 | M0 | Project setup: rules, docs, CI, repository settings; decide the stack (Q-001) | Alpha | in progress |
-
 | After Gold | Android app that controls Keilbot's features through the service's API (D-010) | after Gold | planned |
 
 ## Steps table for the current milestone (written by step 0)
