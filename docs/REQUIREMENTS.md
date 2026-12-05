@@ -23,3 +23,5 @@ Drafted from the owner's product description (D-007, `docs/VISION.md`). These ar
 | #7 | Works with any listing site through replaceable site adapters |
 | #8 | Later version: sign-in per fraternity with username and password |
 | #9 | Hand over the Keilwart role without losing listings (the AI's suggestion) |
+| #11 | Language and local-rule support per country: Germany, then Chile, then Eastern Europe, then America |
+| #12 | Offer and apply for rooms for Erasmus exchange students |
