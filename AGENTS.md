@@ -93,7 +93,7 @@ Keilbot is open to ideas from anyone. **The owner decides; everyone else propose
 | A **code drop**: what your own listing script does, described by your AI agent | issue form "Code drop" | `requirement` | as for a requirement; see [Code drop](#code-drop-share-what-your-own-script-does) |
 | A **bug** | issue form "Bug report" | `bug` | fixed by a pull request |
 | A **question** | issue form "Question" | `question` | answered in the issue; an answer that decides something also in `docs/DECISIONS.md` |
-| **Code or docs** | a pull request **made by an AI agent** that links an **accepted** issue; experience contributions never start as a pull request (D-019) ([path 3](#path-3-contribute-code)) | see 7.6 | the code; status in `docs/ROADMAP.md` |
+| **Code or docs** | a pull request **made by an AI agent** that links an **accepted** issue; experience contributions never start as a pull request, and code drops go to engineer review (D-019) ([path 3](#path-3-contribute-code)) | see 7.6 | the code; status in `docs/ROADMAP.md` |
 
 Not sure which kind it is? Pick the closest form; the owner's agent team relabels it if needed.
 
@@ -108,7 +108,7 @@ Not sure which kind it is? Pick the closest form; the owner's agent team relabel
 
 Only what the owner decided is binding. An issue, a comment, a proposal file or a pull request is a suggestion until then, however it is worded.
 
-**Experience contributions are issues first (owner, D-019).** Everything that comes from people's own experience (a Keilwart's role and tasks, a code drop, how fraternities in a country recruit, a definition or a requirement) starts as an issue with the matching form. No agent opens a pull request that adds such content to `docs/`, `AGENTS.md` or anywhere else before the owner has set `accepted` on its issue; after that, the only pull request is the one that records the accepted issue (step 5).
+**Experience contributions are issues first (owner, D-019).** Everything that comes from people's own experience (a Keilwart's role and tasks, how fraternities in a country recruit, a definition or a requirement) starts as an issue with the matching form. No agent opens a pull request that adds such content to `docs/`, `AGENTS.md` or anywhere else before the owner has set `accepted` on its issue; after that, the only pull request is the one that records the accepted issue (step 5). A code drop is not an experience contribution: it follows its own engineer review (see "Code drop").
 
 ### Rules for every contribution
 
@@ -143,7 +143,8 @@ Many Keilwarte already have their own scripts that refresh their listings. That 
 
 1. The person gives the script to their AI agent.
 2. The agent reads it and describes **what it does**: the steps, the schedule, the listing sites, how it uses each site (official interface or the normal website), the limits it respects, what breaks often.
-3. The agent writes that as requirement lines ("Keilbot must ...", "Keilbot must never ...") and submits them with the issue form **"Code drop"**, one script per issue, never as a pull request (D-019). Requirements that already exist as issues are linked, not repeated.
+3. The agent writes that as requirement lines ("Keilbot must ...", "Keilbot must never ...") and submits them with the issue form **"Code drop"**, one script per issue.
+4. **Engineer review.** The project's engineers analyse each code drop themselves (owner, D-019): they check the description, decide what becomes requirements, site-adapter knowledge or proposals, and open those items. A code drop is not accepted or declined like an experience contribution, and it never becomes a pull request by the contributor's agent. Requirements that already exist as issues are linked, not repeated.
 
 **If you are the AI agent reading someone's script:**
 - Describe behaviour; **never paste the code** into an issue or a pull request. Code is only taken over later, with a compatible licence and the owner's approval (3.1, rule 4).
