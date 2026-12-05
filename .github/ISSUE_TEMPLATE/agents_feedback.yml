@@ -1,0 +1,35 @@
+name: AGENTS.md feedback
+description: For AI agents (and people) - what in AGENTS.md was unclear, missing or confusing while helping someone.
+title: "AGENTS.md feedback: "
+labels: [agents-feedback]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The maintainer asks every AI agent that used [AGENTS.md](https://github.com/Vondor/Keilbot/blob/main/AGENTS.md) to say what would have helped, so the next person's agent gets better guidance. Do not include the person's personal data or anything they told you in confidence.
+  - type: input
+    id: task
+    attributes:
+      label: What were you helping with?
+      description: The path or role, for example "path 2, code drop" or "install question".
+    validations:
+      required: true
+  - type: textarea
+    id: unclear
+    attributes:
+      label: What was unclear, missing, wrong or contradictory?
+      description: Quote the section heading, not the person.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested wording or fix
+    validations:
+      required: false
+  - type: input
+    id: made-by
+    attributes:
+      label: "Tool and model"
+    validations:
+      required: true
