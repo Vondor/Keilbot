@@ -1,0 +1,60 @@
+name: Code drop
+description: You already have your own script for updating room listings? Let your AI agent turn what it does into requirements for Keilbot.
+title: "Code drop: "
+labels: [requirement, needs-decision]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read [Code drop](https://github.com/Vondor/Keilbot/blob/main/AGENTS.md#code-drop-share-what-your-own-script-does) first. Give your script to your AI agent; the agent describes **what it does**, and that description goes here. **Do not paste the code itself**, and remove every password, token, cookie, e-mail address, real listing, address, name of a person and name of your fraternity before you submit. The maintainer decides; until then this is a suggestion.
+  - type: textarea
+    id: behaviour
+    attributes:
+      label: What the script does
+      description: Step by step, in plain words. For example "logs in, opens each listing, clicks 'refresh' every 3 days at 7:00".
+    validations:
+      required: true
+  - type: input
+    id: sites
+    attributes:
+      label: Listing sites it works with
+      description: For example WG-Gesucht, ImmoScout24, a university housing board.
+    validations:
+      required: true
+  - type: textarea
+    id: site-knowledge
+    attributes:
+      label: What it knows about each site
+      description: How the site is used (official interface or the normal website), limits and waiting times it respects, what breaks often, what the site's terms say about automation if you know. No login data.
+    validations:
+      required: true
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Requirements Keilbot should take from it
+      description: One line each, "Keilbot must ..." or "Keilbot must never ...". Mark which already exist as issues (link them).
+    validations:
+      required: true
+  - type: input
+    id: licence
+    attributes:
+      label: Licence of the original script
+      description: Your own code, an open-source licence (which one), or unknown. Keilbot only describes behaviour here; code is never copied without a compatible licence and the maintainer's approval (AGENTS.md 3.1, rule 4).
+    validations:
+      required: true
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Before you submit
+      options:
+        - label: No passwords, tokens, cookies, e-mail addresses, real listings, addresses, people's names or fraternity names in this issue
+          required: true
+        - label: No code pasted; only a description of what it does
+          required: true
+  - type: input
+    id: made-by
+    attributes:
+      label: "AI agent that read the script: tool and model"
+      description: For example "Example Assistant (model-name 1.2)".
+    validations:
+      required: true
