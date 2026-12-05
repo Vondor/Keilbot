@@ -6,11 +6,13 @@ An application for the Keilwart of a student fraternity: every room listing and 
 
 **Status:** Alpha, project setup (M0). Nothing to install yet.
 
+**Right now: ideas, definitions and requirements only, no code, until at least 13 December 2026** (D-006). The maintainer announces here when code contributions open.
+
 **Three ways in** ([`AGENTS.md`, "Which path are you on?"](AGENTS.md#which-path-are-you-on)):
 
 1. **Use it** for your fraternity: [`docs/INSTALL.md`](docs/INSTALL.md) (nothing to install yet).
 2. **Shape it**: requirements, definitions such as [the Keilwart role](docs/KEILWART.md), proposals and bugs as issues: [`AGENTS.md`, "Start here"](AGENTS.md#start-here-how-to-add-something).
-3. **Write code** through an AI agent that follows [`AGENTS.md`](AGENTS.md#path-3-contribute-code); pull requests come from agents only.
+3. **Write code** (not open yet, see above) through an AI agent that follows [`AGENTS.md`](AGENTS.md#path-3-contribute-code); pull requests come from agents only.
 
 - Rules for every contributor, human or AI: [`AGENTS.md`](AGENTS.md)
 - Contributing: [`CONTRIBUTING.md`](CONTRIBUTING.md)

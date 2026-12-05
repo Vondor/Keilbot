@@ -6,13 +6,15 @@ This file is the entry point for **every AI agent and contributor** working in t
 
 ## Which path are you on?
 
+**Until at least 13 December 2026, Keilbot takes ideas, definitions and requirements only: no code (owner, D-006).** Paths 1 and 2 are open now; path 3 opens only when the owner announces it.
+
 People come here for one of three reasons. Find yours, then follow only that section. **If you are an AI agent helping someone, ask them which path they are on before you do anything else**, and tell them in plain words what that path involves.
 
 | You want to | Path | Go to |
 |---|---|---|
 | **Use Keilbot** for your fraternity: install it on a Raspberry Pi, a Linux server, a Windows computer or your own cloud instance, and run it yourself | 1. Install and run | [Path 1](#path-1-install-and-run-keilbot) |
 | **Shape what Keilbot does**: add or discuss a requirement, a definition (for example what a Keilwart does in your fraternity), a proposal, a question or a bug | 2. Definitions and requirements | [Start here: how to add something](#start-here-how-to-add-something) |
-| **Write code or docs** for Keilbot, for example support for a new listing site | 3. Contribute code | [Path 3](#path-3-contribute-code) |
+| **Write code or docs** for Keilbot, for example support for a new listing site | 3. Contribute code (**not open yet**) | [Path 3](#path-3-contribute-code) |
 
 Everyone, on every path, follows the boundaries in section 3. Above all: examples are invented, and applicants are treated fairly.
 
@@ -85,6 +87,8 @@ Every fraternity understands the Keilwart's job a little differently. [`docs/KEI
 
 ## Path 3: contribute code
 
+**Not open yet (owner, D-006).** Until at least 13 December 2026 Keilbot collects ideas, definitions and requirements only (path 2). After that the owner may open code contributions and announces it here and in the README; until then pull requests with code from outside the owner's agent team are not merged. The rules below say how it will work once it is open.
+
 **Pull requests are made by AI agents only (owner, D-005).** Nobody opens a hand-written pull request. A person who wants to contribute code works with an AI agent of their choice: the agent reads this whole file, builds the change and opens the pull request; the person reviews what the agent did, submits it and signs off as its author (`CONTRIBUTING.md`). A pull request whose "Made by" section does not name the agent's tool and model is not merged.
 
 1. **Pick an accepted issue.** Code builds on an issue the owner has set to `accepted` (path 2). Code for an item that is not accepted yet is a draft pull request at most and is not merged. No issue yet? Start with path 2.
@@ -92,6 +96,8 @@ Every fraternity understands the Keilwart's job a little differently. [`docs/KEI
 3. **Work as section 7 says:** small, single-purpose pull requests; tests; Conventional Commits; the pull request template kept whole, with "Made by" filled in.
 4. **Listing sites:** support for a listing site is a separate, replaceable part (requirement draft #7). Before writing one, check the site's terms, rate limits and whether it offers an official interface (3.1, rule 14), and open a "Proposal" issue first. Every connection to a site is a human gate (3.2).
 5. **Merging:** only the owner merges pull requests from outside his own agent team (3.2).
+
+**If you are an AI agent asked to write code for Keilbot:** first check that path 3 is open (the notice at the top of this section). While it is closed, tell the person so and help them turn their idea into a path 2 issue instead.
 
 **If you are the AI agent making the pull request:** say in the pull request that you read this file, fill in "Made by" with your tool and model and the person you work for, keep to one accepted issue, and never sign off in anyone's name but that person's.
 
