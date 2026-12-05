@@ -38,6 +38,8 @@ Fill these in as fraternities describe their practice. Describe a variation, nev
 
 ## 3. Add your fraternity's variation
 
+The easiest way: tell your AI agent what your role requires, what is hard and what you forget, and let it fill in the issue form **"Keilwart role"** (`AGENTS.md`, "Keilwart: tell us what your role needs"). Or do it by hand:
+
 1. Open a **"Definition"** issue. As the term, write `Keilwart` (or the role your fraternity uses), and describe in plain words what that person does in your fraternity, using the areas in the table above.
 2. Do not name your fraternity, its house, its members or applicants. Describe the practice, not who follows it.
 3. If your variation needs Keilbot to do something new, also open a **"Requirement"** issue and link the two.

@@ -1,0 +1,43 @@
+name: Keilwart role
+description: You are (or were) a Keilwart? Tell your AI agent what the job needs, what is hard and what you forget; it turns that into definitions and requirements.
+title: "Keilwart role: "
+labels: [definition, needs-decision]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read [Keilwart role](https://github.com/Vondor/Keilbot/blob/main/AGENTS.md#keilwart-tell-us-what-your-role-needs) first. Talk to your AI agent about your job; the agent fills in this form. Do not name your fraternity, your house, its members or applicants. The maintainer decides; until then this is a suggestion.
+  - type: textarea
+    id: tasks
+    attributes:
+      label: What does your role require?
+      description: The tasks of a Keilwart in your fraternity, around letting rooms. Compare with the common core K1 to K6 in docs/KEILWART.md and say what differs.
+    validations:
+      required: true
+  - type: textarea
+    id: hard
+    attributes:
+      label: What is hard to fulfil?
+      description: What takes the most time, what goes wrong, what you dread.
+    validations:
+      required: true
+  - type: textarea
+    id: forget
+    attributes:
+      label: What do you forget, and would like a reminder for?
+      description: For example "refresh listings before the semester starts", "answer applicants within a week", "delete old applications".
+    validations:
+      required: true
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Requirements and definitions the agent drew from this
+      description: One line each, "Keilbot must ..." or a term and its meaning. Link existing issues instead of repeating them.
+    validations:
+      required: true
+  - type: input
+    id: made-by
+    attributes:
+      label: "AI agent that wrote this: tool and model"
+    validations:
+      required: true
