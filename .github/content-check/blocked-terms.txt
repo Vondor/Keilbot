@@ -81,6 +81,17 @@ ableism       \bspast(?:i|is|en)?\b
 ableism       \bmongoloid\w*
 ableism       \bbehindis?\b
 
+# Violent extremism, any direction: slogans of banned organisations and calls
+# for violence. Political opinions themselves are not listed here; the
+# optional AI review flags political advocacy of every direction as off-topic.
+extremism     \bmeine ehre heisst treue\b
+extremism     \balles fuer deutschland\b
+extremism     \bblut und ehre\b
+extremism     \brahowa\b
+extremism     \bdeutschland verrecke\b
+extremism     \bkill all (?:jews|muslims|christians|cops|whites|blacks|gays)\b
+extremism     \btod (?:allen|den) (?:juden|muslimen|christen|bullen|auslaendern|linken|rechten)\b
+
 # Deutsch: Belästigung und Drohungen
 harassment    \bbring(?:t)? (?:dich|euch) um\b
 harassment    \bich (?:bring|bringe|toete) dich um\b

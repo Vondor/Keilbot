@@ -1,6 +1,6 @@
 # Content check
 
-Keeps racism, sexism, antisemitism, homophobia, transphobia, ableism, harassment and discriminatory screening logic out of Keilbot (AGENTS.md principle 1, hard rules 1, 11 and 12; decision D-004). Workflow: `.github/workflows/content-check.yml`.
+Keeps racism, sexism, antisemitism, homophobia, transphobia, ableism, harassment, violent extremism and discriminatory screening logic out of Keilbot, and keeps the project out of politics (AGENTS.md principle 1, hard rules 1, 11 and 12; decision D-004). Workflow: `.github/workflows/content-check.yml`.
 
 Note: `blocked-terms.txt` and the tests list abusive words on purpose, so that the check can find them. The check skips this directory.
 
@@ -10,7 +10,7 @@ Note: `blocked-terms.txt` and the tests list abusive words on purpose, so that t
 |---|---|---|---|
 | **Content check** | every pull request, every push to `main` | Self-test, then reads only the lines a pull request adds (on `main`: every file). Fails on abusive wording in English or German anywhere, and on identifiers in source code that name a protected characteristic (origin, gender, religion or belief, disability, age, sexual identity) or an obvious stand-in (native language, birth date). | yes |
 | **Content check (issue and PR text)** | issue or pull request opened or edited, every comment | Checks the title, description or comment for abusive wording. On a hit it fails and adds the label `needs-moderation`; it posts no comment and deletes nothing. The maintainer decides. | flags only |
-| **Content review (AI, optional)** | pull request opened or updated, only if the secret `ANTHROPIC_API_KEY` exists | Claude reads the title, description and diff and comments on subtler cases: stereotypes, demeaning jokes, proxies such as postcode for origin, automatic rejection. | no, advisory |
+| **Content review (AI, optional)** | pull request opened or updated, only if the secret `ANTHROPIC_API_KEY` exists | Claude reads the title, description and diff and comments on subtler cases: stereotypes, demeaning jokes, proxies such as postcode for origin, automatic rejection, extremism, and political advocacy of any direction. | no, advisory |
 
 The word lists come from the base branch, so a pull request cannot switch off the check that reviews it; a change to the lists takes effect after it is merged. A pull request that edits this directory or the workflow gets a warning to review those files by hand.
 
@@ -31,6 +31,10 @@ Issue and pull request text cannot be allowed this way. If you quote abuse you r
 python3 -m unittest discover -s .github/content-check
 python3 .github/content-check/check_terms.py files --repo .
 ```
+
+## Politics
+
+Keilbot takes no political side. Political advocacy of any direction (for or against a party, movement or ideology, left or right, feminist or anti-feminist alike) is off-topic in code, docs, issues and pull requests. The word lists block only violent extremism (slogans of banned organisations, calls for violence against a group), the same way for every direction; political opinions themselves are judged by the optional AI review, which flags them as off-topic with one standard for every side, and by the maintainer. Equal treatment of applicants regardless of gender, origin, religion, disability, age or sexual identity is required by law (AGG) and by AGENTS.md; it is not a political position, and the checks for it stay.
 
 ## The AI review
 

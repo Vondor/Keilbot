@@ -35,6 +35,16 @@ class Blocked(unittest.TestCase):
                       self.cats("Geh doch zurück in dein Land"))
         self.assertIn(("blocked", "sexism"), self.cats("blöde Schlampe"))
 
+    def test_violent_extremism(self):
+        self.assertIn(("blocked", "extremism"),
+                      self.cats("Meine Ehre heißt Treue"))
+        self.assertIn(("blocked", "extremism"), self.cats("Tod allen Juden"))
+
+    def test_political_opinions_are_not_blocked_by_words(self):
+        for text in ["Feminismus", "feminist", "konservativ", "Partei",
+                     "Deutschland ist ein Land", "kill all processes"]:
+            self.assertEqual(self.cats(text), set(), text)
+
     def test_symbols_read_as_letters(self):
         self.assertIn(("blocked", "racism"), self.cats("n1gg3r"))
         self.assertIn(("blocked", "ableism"), self.cats("what a r3tard"))
