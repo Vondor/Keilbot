@@ -17,6 +17,8 @@ A fraternity house usually has several rooms, often free at the same time around
 5. **Later: sign-in per fraternity.** A later version adds accounts with username and password, so several people of one fraternity can use the same installation (draft #8).
 6. **Handing over the role** when the Keilwart changes (draft #9; the AI's suggestion, not in the owner's description).
 
+Fraternities differ: men only, women only or mixed; religious, political or neither. Every kind is legitimate, and each installation states its own membership criteria openly (D-005).
+
 The Keilwart always decides whom to invite and whom to give a room. Keilbot prepares; it never decides about an applicant (`AGENTS.md`, principle 1 and rules 11 and 12).
 
 ## Who works on it
@@ -32,5 +34,4 @@ The owner decides what is accepted (D-003).
 ## Open points
 
 - Stack and packaging for the four platforms: Q-001.
-- How Keilbot handles the rules a fraternity sets for who may rent a room, given principle 1: Q-006.
 - One installation per fraternity with several users, as opposed to a hosted service: Q-007.

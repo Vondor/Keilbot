@@ -29,7 +29,8 @@ Fill these in as fraternities describe their practice. Describe a variation, nev
 |---|---|---|
 | Who lets the rooms | the Keilwart; a separate house warden (Hauswart); the alumni association or house association that owns the house; a committee | the user role must not be tied to one title; the word shown in the app may need to be configurable |
 | Who decides on a tenant | the Keilwart alone; the Keilwart with the chair; the members' meeting (Convent); the house association | Keilbot may need to share a shortlist with others before an invitation is sent |
-| Who may rent | anyone; students only; members and prospective members only; other criteria set by the fraternity | **open question Q-006:** how such criteria fit principle 1 and rule 12 of `AGENTS.md` (no use of protected characteristics). Until the owner decides, Keilbot stores no eligibility rule that uses a protected characteristic |
+| Who may rent | anyone; students only; members and prospective members only; men only, women only or mixed; members of a denomination; other criteria set by the fraternity | every kind of fraternity is legitimate (D-005): the installation declares its membership criteria openly, listings show them, and the Keilwart decides. Nothing beyond the declared criteria may use a protected characteristic (`AGENTS.md` principle 1, rule 12) |
+| Kind of fraternity | men only, women only, mixed; religious, political, or neither | part of the declared membership criteria (D-005) |
 | Term of office | one semester; one year; open-ended | handover matters most for short terms (K6) |
 | Link to recruitment | the Keilwart also recruits new members ("keilen") and the room is part of that; or renting is separate from recruitment | affects how listings are worded and who reads applications |
 | Listing sites | one site; several; the university's housing board; the fraternity's own website | site adapters (draft #7) |

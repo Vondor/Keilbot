@@ -157,7 +157,7 @@ Work is placed in a stage, never "before or after 1.0": **Alpha** (owner and age
 
 ## 2. Principles (priority order; the lower number wins a conflict)
 
-1. **Applicants are treated fairly and their data is safe.** Screening never decides on its own, never uses characteristics protected by anti-discrimination law (in Germany the AGG: origin, gender, religion or belief, disability, age, sexual identity), and every suggestion can be explained.
+1. **Applicants are treated fairly and their data is safe.** Screening never decides on its own, never uses characteristics protected by anti-discrimination law (in Germany the AGG: origin, gender, religion or belief, disability, age, sexual identity) beyond the membership criteria the fraternity declares openly (for example men only, women only, mixed, or a denomination; D-005), and every suggestion can be explained.
 2. **Privacy and ownership.** The user's data stays on the user's machine unless they explicitly choose otherwise.
 3. **Simplicity for the user.**
 4. **Openness:** open formats, open source.
@@ -178,7 +178,7 @@ Work is placed in a stage, never "before or after 1.0": **Alpha** (owner and age
 9. Never change the licence, mission, principles or this Boundaries section yourself: propose it in a pull request.
 10. Never weaken or disable tests, CI or linters to make a build pass.
 11. Never let screening reject, rank out or contact an applicant without the owner's explicit confirmation of that action.
-12. Never use or infer characteristics protected by anti-discrimination law (AGG) in screening, and never store them beyond what the applicant wrote.
+12. Never use or infer characteristics protected by anti-discrimination law (AGG) in screening, except a membership criterion the fraternity has declared openly in its settings and listings (D-005), and never store them beyond what the applicant wrote.
 13. Never keep applicants' data longer than the vacancy needs; deletion after a configurable period is the default (GDPR storage limitation).
 14. Never work around a listing platform's terms of service, rate limits or anti-bot measures; prefer official interfaces where a platform offers one.
 (11 to 14 are proposed by the setup pull request and become binding when the owner merges it.)
@@ -213,6 +213,7 @@ The owner may delegate merging of pull requests that touch no human gate to the 
 | Translation | German first; to be decided whether more languages are needed (Q-001) |
 
 ## 5. Domain rules
+- Each installation declares its fraternity's membership criteria (for example men only, women only or mixed; a denomination; political or not) openly; listings show them, and Keilbot compares an application only with them and only with what the applicant wrote (D-005).
 - A listing update changes only what the owner set; it never changes price, dates or conditions on its own.
 - Every screening summary shows which of the applicant's own statements it is based on.
 - Dates and times are stored with a time zone; amounts of money in euro cents as integers.
