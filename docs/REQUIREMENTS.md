@@ -9,4 +9,17 @@ The mission, principles and boundaries in `AGENTS.md` are not repeated here; the
 | ID | Requirement | Who needs it | How we know it works | Status | Roadmap step |
 |---|---|---|---|---|---|
 
-None yet.
+None accepted yet.
+
+## Drafts waiting for the owner's decision
+
+Drafted from the owner's product description (D-007, `docs/VISION.md`). These are suggestions until the owner sets `accepted` on the issue; then a pull request moves the row into the table above.
+
+| Issue | Draft requirement |
+|---|---|
+| #4 | One overview of all listings and all applications |
+| #5 | Listings are updated automatically by a 24/7 service |
+| #6 | Runs on a Raspberry Pi, a Linux server, Windows or a cloud instance |
+| #7 | Works with any listing site through replaceable site adapters |
+| #8 | Later version: sign-in per fraternity with username and password |
+| #9 | Hand over the Keilwart role without losing listings (the AI's suggestion) |
