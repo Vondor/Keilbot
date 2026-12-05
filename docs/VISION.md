@@ -21,6 +21,8 @@ A fraternity house usually has several rooms, often free at the same time around
 9. **Handing over the role** whenever the office changes hands (R-9; the AI's suggestion, accepted by the owner).
 10. **AI native.** The Keilwart can ask their own AI assistant what the listings are doing, who applied and whom to reply to, through an MCP server that is off by default (R-17, D-016).
 
+11. **Proposed: a fraternity directory with a map, and Keilbot as a listing site of its own.** People who are looking for a fraternity see on a map which fraternities exist and filter them by what matters to them: who can join (men only, women only, everyone), fencing, a required religion, playing an instrument, and more. Fraternities add and maintain their own profile from their installation; free rooms appear there and people apply through Keilbot. The owner gave this direction on 2026-12-05; the details are drafts until he accepts them: #19 (directory and map), #20 (filters), #21 (Keilbot as a listing site), #22 (how the directory runs, Q-008).
+
 Fraternities differ: men only, women only or mixed; religious, political or neither. Every kind is legitimate, and each installation states its own membership criteria openly (D-005).
 
 The Keilwart always decides whom to invite and whom to give a room. Keilbot prepares; it never decides about an applicant (`AGENTS.md`, principle 1 and rules 11 and 12).
@@ -38,3 +40,4 @@ The owner decides what is accepted (D-003).
 ## Open points
 
 - Stack and packaging for the four platforms: Q-001.
+- How the shared directory runs next to one installation per fraternity (D-017): Q-008, proposal #22.

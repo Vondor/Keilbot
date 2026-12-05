@@ -20,4 +20,9 @@ The mission, principles and boundaries in `AGENTS.md` are not repeated here; the
 
 ## Drafts waiting for the owner's decision
 
-None at the moment. A new requirement issue waits here until the owner sets `accepted` on it; then a pull request adds its row to the table above.
+- [#19](https://github.com/Vondor/Keilbot/issues/19): fraternity directory with a map, where fraternities add themselves.
+- [#20](https://github.com/Vondor/Keilbot/issues/20): filter fraternities by their declared criteria (who can join, fencing, religion, music).
+- [#21](https://github.com/Vondor/Keilbot/issues/21): Keilbot as a listing site of its own (free rooms and applications).
+- Proposal [#22](https://github.com/Vondor/Keilbot/issues/22): how the directory runs (Q-008).
+
+A new requirement issue waits here until the owner sets `accepted` on it; then a pull request adds its row to the table above.

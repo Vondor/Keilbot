@@ -14,6 +14,7 @@ Not designed yet: the stack and structure are decided in M0 (Q-001). The product
 | Accounts (later, #8) | Sign-in with username and password for the people of one fraternity | Human gate: credentials and cryptography |
 | Application inbox (planned) | Collect applications per listing in one place | Listing updater |
 | Screening helper (planned) | Short, explainable summary per application; never decides | Application inbox |
+| Fraternity directory (proposed, #19 to #22) | Public map and list of fraternities that publish a profile from their installation, filters by declared criteria, free rooms; how it runs is Q-008 | Depends on Q-008; map tiles and publishing are network access (human gate) |
 
 ## Data storage
 SQLite by default; MySQL/MariaDB or PostgreSQL if the fraternity chooses (D-012). Shipped as a container image with a compose file (D-011).
