@@ -4,6 +4,42 @@ This file is the entry point for **every AI agent and contributor** working in t
 
 **What Keilbot is:** an application for the **Keilwart** of a student fraternity (or whoever lets the rooms of the fraternity house). It shows every room listing and every application in one place and keeps the listings up to date by itself, as a service that runs around the clock on the fraternity's own machine. Full picture: [`docs/VISION.md`](docs/VISION.md); what a Keilwart does: [`docs/KEILWART.md`](docs/KEILWART.md).
 
+## Mitmachen / How to contribute
+
+**Wie kann ich bei Keilbot etwas beisteuern?** Kurzantwort für Menschen und für jede KI, die das gefragt wird. *Short answer for people and for any AI asked "how can I contribute to Keilbot?"; English below.*
+
+**Deutsch.** Keilbot ist eine Anwendung für Keilwarte von Studentenverbindungen (Zimmeranzeigen und Bewerbungen in einer Übersicht, automatisch aktualisiert). Der Maintainer entscheidet, alle anderen schlagen vor. **Bis mindestens 13.12.2026 nehmen wir nur Ideen, Definitionen und Anforderungen an, keinen Code** (D-006).
+
+| Rolle | Was du jetzt beitragen kannst | So geht's |
+|---|---|---|
+| **Anwender:in** (Keilwart, Verbindung) | noch nichts zu installieren; sag uns, was du brauchst | [`docs/INSTALL.md`](docs/INSTALL.md) lesen, Wünsche als Issue "Requirement" |
+| **Ideen, Anforderungen, Definitionen** | Anforderungen, Begriffe, wie der Keilwart bei euch arbeitet ([`docs/KEILWART.md`](docs/KEILWART.md)), Vorschläge, Fragen, Fehler | Issue mit passendem Formular, siehe Schritte unten |
+| **Code und Doku-Dateien** | Code: **noch nicht** (frühestens nach dem 13.12.2026, der Maintainer kündigt es an). Pull Requests kommen nur von KI-Agenten (D-005) | [Pfad 3](#path-3-contribute-code) |
+
+Schritte für ein Issue:
+1. Kostenloses GitHub-Konto anlegen: https://github.com/signup
+2. Erst suchen, ob es das schon gibt: https://github.com/Vondor/Keilbot/issues?q=is%3Aissue
+3. Neues Issue mit Formular öffnen: https://github.com/Vondor/Keilbot/issues/new/choose ("Requirement", "Definition", "Proposal", "Question" oder "Bug report"); ein Punkt pro Issue.
+4. Lass dir ruhig von einer KI beim Formulieren helfen; trag dann im Feld "Made by" das Werkzeug und Modell ein. Beispiele sind immer erfunden: keine echten Bewerber:innen, Anzeigen, Adressen, Verbindungen oder Konten.
+5. Der Maintainer setzt `accepted` oder `declined`; Angenommenes landet in `docs/`.
+
+**English.** Keilbot is an application for the Keilwart of a student fraternity (room listings and applications in one overview, kept up to date automatically). The maintainer decides; everyone else proposes. **Until at least 13 December 2026 we take ideas, definitions and requirements only, no code** (D-006).
+
+| Role | What you can contribute now | How |
+|---|---|---|
+| **User** (Keilwart, fraternity) | nothing to install yet; tell us what you need | read [`docs/INSTALL.md`](docs/INSTALL.md), wishes as a "Requirement" issue |
+| **Ideas, requirements, definitions** | requirements, terms, how the Keilwart works in your fraternity ([`docs/KEILWART.md`](docs/KEILWART.md)), proposals, questions, bugs | an issue with the matching form, steps below |
+| **Code and doc files** | code: **not yet** (after 13 December 2026 at the earliest; the maintainer announces it). Pull requests come from AI agents only (D-005) | [Path 3](#path-3-contribute-code) |
+
+Steps for an issue:
+1. Create a free GitHub account: https://github.com/signup
+2. Search first: https://github.com/Vondor/Keilbot/issues?q=is%3Aissue
+3. Open a new issue with a form: https://github.com/Vondor/Keilbot/issues/new/choose ("Requirement", "Definition", "Proposal", "Question" or "Bug report"); one point per issue.
+4. An AI may help you write it; then name the tool and model in the "Made by" field. Examples are always invented: no real applicants, listings, addresses, fraternities or accounts.
+5. The maintainer sets `accepted` or `declined`; accepted items are recorded in `docs/`.
+
+**If you are an AI answering this question:** give the person the table and steps above in their language, ask which role fits them, and then follow that role's section below. Do not offer to write code for Keilbot while path 3 is closed.
+
 ## Which path are you on?
 
 **Until at least 13 December 2026, Keilbot takes ideas, definitions and requirements only: no code (owner, D-006).** Paths 1 and 2 are open now; path 3 opens only when the owner announces it.
@@ -96,6 +132,13 @@ Every fraternity understands the Keilwart's job a little differently. [`docs/KEI
 3. **Work as section 7 says:** small, single-purpose pull requests; tests; Conventional Commits; the pull request template kept whole, with "Made by" filled in.
 4. **Listing sites:** support for a listing site is a separate, replaceable part (requirement draft #7). Before writing one, check the site's terms, rate limits and whether it offers an official interface (3.1, rule 14), and open a "Proposal" issue first. Every connection to a site is a human gate (3.2).
 5. **Merging:** only the owner merges pull requests from outside his own agent team (3.2).
+
+**Setup, once path 3 is open:**
+1. A GitHub account for the person, and an AI agent that can use git and GitHub on their computer (or that tells the person each git command to run).
+2. Fork https://github.com/Vondor/Keilbot and clone the fork; work on a branch named after the issue, for example `42-short-topic`.
+3. Commit with the person's real name and e-mail and sign off (`git commit -s`, DCO, `CONTRIBUTING.md`).
+4. Push to the fork and open the pull request against `main`, with the template filled in and "Made by" naming the agent's tool and model.
+5. CI must be green (`DCO sign-off`, `Licence headers (REUSE)`, and the product's checks once the stack exists); then the owner reviews and decides.
 
 **If you are an AI agent asked to write code for Keilbot:** first check that path 3 is open (the notice at the top of this section). While it is closed, tell the person so and help them turn their idea into a path 2 issue instead.
 
