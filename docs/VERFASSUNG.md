@@ -18,9 +18,10 @@ Agents bereiten Entscheidungen vor, dokumentieren Vorschläge und führen freige
 
 Wenn du eine andere Richtung verfolgen möchtest, kannst du Keilbot unter den Bedingungen der [Projektlizenz](../LICENSE) forken. Der Maintainer unterstützt deine Entscheidung für einen eigenen Fork.
 
-## Offene Verfassungsfragen
+## Artikel 5 – Verfassungsänderungen
 
-Vor der Verabschiedung sind zwei Fragen zu klären:
+Allein der Maintainer bestimmt das Verfahren für Verfassungsänderungen. Er allein entscheidet, ob und in welcher Fassung eine Änderung in Kraft tritt.
 
-- Wie können diese Artikel später geändert werden, und wie wird die jeweils geltende Fassung kenntlich gemacht?
-- Wer darf entscheiden, wenn der Maintainer dauerhaft ausfällt oder sein Amt übergibt?
+## Offene Frage – Nachfolge
+
+Wer das Amt bei einer Übergabe oder einem dauerhaften Ausfall des Maintainers übernimmt, ist offen.
