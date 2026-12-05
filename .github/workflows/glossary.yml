@@ -1,0 +1,20 @@
+# Checks the format of the scene-terms table in docs/GLOSSARY.md, so AI-made
+# glossary pull requests can be reviewed and merged quickly (D-021). Keep the
+# job name stable; required checks refer to it by name.
+name: Glossary
+on:
+  pull_request:
+    paths: ["docs/GLOSSARY.md", ".github/glossary-check/**", ".github/workflows/glossary.yml"]
+  push:
+    branches: [main]
+    paths: ["docs/GLOSSARY.md", ".github/glossary-check/**"]
+permissions:
+  contents: read
+jobs:
+  glossary:
+    name: Glossary format
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -m unittest discover -s .github/glossary-check
+      - run: python3 .github/glossary-check/check_glossary.py docs/GLOSSARY.md
