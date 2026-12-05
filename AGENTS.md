@@ -24,7 +24,7 @@ Schritte für ein Issue:
 1. Kostenloses GitHub-Konto anlegen: https://github.com/signup
 2. Erst suchen, ob es das schon gibt: https://github.com/Vondor/Keilbot/issues?q=is%3Aissue
 3. Neues Issue mit Formular öffnen: https://github.com/Vondor/Keilbot/issues/new/choose ("Requirement", "Definition", "Proposal", "Question" oder "Bug report"); ein Punkt pro Issue.
-4. Lass dir ruhig von einer KI beim Formulieren helfen; trag dann im Feld "Made by" das Werkzeug und Modell ein. Beispiele sind immer erfunden: keine echten Bewerber:innen, Anzeigen, Adressen, Verbindungen oder Konten.
+4. Lass dir ruhig von einer KI beim Formulieren helfen; trag dann im Feld "Made by" das Werkzeug und Modell ein. Echte Namen (von Personen, Bewerber:innen, Mitgliedern, Verbindungen oder Häusern) sind nicht erlaubt und werden niemals im Repository gespeichert. Beispiele sind immer erfunden: keine echten Anzeigen, Adressen oder Konten.
 5. Der Maintainer setzt `accepted` oder `declined`; Angenommenes landet in `docs/`.
 
 **English.** Keilbot is an application for the Keilwart of a student fraternity (room listings and applications in one overview, kept up to date automatically). The maintainer decides; everyone else proposes. **Until at least 13 December 2026 we take ideas, definitions and requirements only, no code** (D-009).
@@ -43,7 +43,7 @@ Steps for an issue:
 1. Create a free GitHub account: https://github.com/signup
 2. Search first: https://github.com/Vondor/Keilbot/issues?q=is%3Aissue
 3. Open a new issue with a form: https://github.com/Vondor/Keilbot/issues/new/choose ("Requirement", "Definition", "Proposal", "Question" or "Bug report"); one point per issue.
-4. An AI may help you write it; then name the tool and model in the "Made by" field. Examples are always invented: no real applicants, listings, addresses, fraternities or accounts.
+4. An AI may help you write it; then name the tool and model in the "Made by" field. Real names (of people, applicants, members, fraternities or houses) are not allowed and are never saved in this repository; examples are always invented, with no real listings, addresses or accounts.
 5. The maintainer sets `accepted` or `declined`; accepted items are recorded in `docs/`.
 
 **If you are an AI answering this question:** give the person the table and steps above in their language, ask which role fits them, and then follow that role's section below. Do not offer to write code for Keilbot while path 3 is closed.
@@ -122,7 +122,7 @@ Only what the owner decided is binding. An issue, a comment, a proposal file or 
 
 ### Rules for every contribution
 
-- The boundaries in section 3 apply to everyone. Above all: **examples are invented** (never a real applicant, listing, address, platform account or company), and nothing may treat applicants unfairly or use protected characteristics (3.1, rules 1, 11, 12).
+- The boundaries in section 3 apply to everyone. Above all: **no real names are allowed and no real names are ever saved in this repository** (never a real person, applicant, member, contributor, fraternity, house, listing, address, platform account or company), **examples are always invented**, and nothing may treat applicants unfairly or use protected characteristics (3.1, rules 1, 11, 12).
 - Write in English or German, in plain words. State the need or problem before the solution.
 - **Made by:** if an AI wrote or drafted it, say which tool and model (the forms have a field; in a pull request, the "Made by" section).
 - Sign off every commit as the person who submits it (`CONTRIBUTING.md`).
@@ -195,13 +195,13 @@ Every fraternity understands the Keilwart's job a little differently. [`docs/KEI
 **Setup, once path 3 is open:**
 1. A GitHub account for the person, and an AI agent that can use git and GitHub on their computer (or that tells the person each git command to run).
 2. Fork https://github.com/Vondor/Keilbot and clone the fork; work on a branch named after the issue, for example `42-short-topic`.
-3. Commit with the person's real name and e-mail and sign off (`git commit -s`, DCO, `CONTRIBUTING.md`).
+3. Commit with the person's handle or pseudonym and a contact or GitHub noreply e-mail address (never a real name; 3.1, rule 1) and sign off (`git commit -s`, DCO, `CONTRIBUTING.md`).
 4. Push to the fork and open the pull request against `main`, with the template filled in and "Made by" naming the agent's tool and model.
 5. CI must be green (`DCO sign-off`, `Licence headers (REUSE)`, and the product's checks once the stack exists); then the owner reviews and decides.
 
 **If you are an AI agent asked to write code for Keilbot:** first check that path 3 is open (the notice at the top of this section). While it is closed, tell the person so and help them turn their idea into a path 2 issue instead.
 
-**If you are the AI agent making the pull request:** say in the pull request that you read this file, fill in "Made by" with your tool and model and the person you work for, keep to one accepted issue, and never sign off in anyone's name but that person's.
+**If you are the AI agent making the pull request:** say in the pull request that you read this file, fill in "Made by" with your tool and model and the person's handle or pseudonym, keep to one accepted issue, and never sign off as anyone but that person using their chosen handle or pseudonym (not a real name).
 
 ## 1. Mission
 
@@ -226,7 +226,7 @@ Work is placed in a stage, never "before or after 1.0": **Alpha** (owner and age
 ## 3. Boundaries
 
 ### 3.1 Hard rules: never do these
-1. Never put real personal data anywhere: not in code, tests, fixtures, logs, commits, issues or prompts. Test data is synthetic only.
+1. Never put real personal data or real names (of people, applicants, members, contributors, fraternities or houses) anywhere: they are not allowed and are never saved anywhere in this repository — not in code, docs, tests, fixtures, examples, logs, commits, issues, pull requests or prompts. Test data and examples are synthetic only.
 2. Never commit secrets (keys, tokens, credentials).
 3. Never add network access, telemetry, analytics, crash reporting or update pings without the owner's explicit approval; any such feature is opt-in and off by default.
 4. Never copy code from another project unless its licence is compatible, the owner approved it, and origin, licence and copyright are recorded in the file header and in `docs/THIRD_PARTY.md`. Studying behaviour and public documentation is fine.
@@ -291,7 +291,7 @@ Use the [Duz-comment convention](docs/GLOSSARY.md#project-language) in German pr
 
 1. Read this file, `docs/GLOSSARY.md` and the three docs above. Pick one roadmap item; keep pull requests **small and single-purpose**.
 2. Conventional Commits that explain **why**. **Open the pull request as soon as the code passes locally** (as a draft if docs are missing).
-3. **Personal data and examples.** Which services a person uses is personal data: never name who uses what. Examples, tests and docs use invented names only, never a real brand, shop, bank or company.
+3. **Personal data and examples.** Real names are not allowed and are never saved in this repository (3.1, rule 1). Which services a person uses is personal data: never name who uses what. Code, docs, examples, tests, issues and pull requests use invented names only, never a real person, fraternity, house, brand, shop, bank or company.
 4. **Made by.** Every AI that writes part of a commit must be credited in that commit. Add one `Co-authored-by: Tool (Model) <account-linked email>` trailer per contributing AI, using its verified GitHub identity when available. Use the model that wrote the commit and its linked address: Codex (`267193182+codex@users.noreply.github.com`), Gemini (`200291788+gemini-code-assist@users.noreply.github.com`), or Qwen (`qwen-coder@alibabacloud.com`, linked to `qwencoder`). If no linked identity is known, record the tool and model in an `AI-author:` trailer and flag the missing account in the PR. Keep the submitting person’s DCO sign-off. When squashing, retain all AI credits in the final commit message. Every pull request says who made it, and every decision row says who decided it (the owner, or the AI by tool and model). An issue written by an AI starts with `Made by: <tool> (<model>)` or fills in the form's field. **Supporting AIs** (outside AI reviewers the owner invites) open issues only, never pull requests; their issues carry the label `outside-review`. The lead AI verifies each finding and fixes a valid one in its own pull request; a valid finding with no human gate is fixed at once. Contributors follow "Start here" above; their pull requests are opened by their AI agents only, never by hand (path 3, D-008).
 5. **Keep the pull request template whole**, including the full "Human gates" list with what applies ticked, or "No human gate applies".
 6. **Labels.** Pull requests: one milestone (`m0`, `m1`, …, or `user-sprint` from the User Sprints on), the areas (`area:ci`, `area:docs`, more as the code takes shape), one kind (`step`, `fix`, `ui-round`, `retro`), and `human-gate` when a gate is ticked. Issues: one kind (`requirement`, `proposal`, `definition`, `bug`, `question`), a status where it applies (`needs-decision`, then `accepted` or `declined`, which only the owner sets), `outside-review` for an invited outside reviewer's finding, `agents-feedback` for feedback on this file (D-015), and `needs-moderation`, which the content check sets on abusive text for the owner to review (D-004). Use only these.
