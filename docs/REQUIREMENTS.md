@@ -8,20 +8,16 @@ The mission, principles and boundaries in `AGENTS.md` are not repeated here; the
 
 | ID | Requirement | Who needs it | How we know it works | Status | Roadmap step |
 |---|---|---|---|---|---|
-
-None accepted yet.
+| R-4 | One overview in the web GUI with every listing of the house (on every site) and every application for each listing; nothing in it is decided automatically. [#4](https://github.com/Vondor/Keilbot/issues/4) | the Keilwart | with invented data, listings grouped by room with site, last update and number of applications; applications newest first with the applicant's own text | accepted | |
+| R-5 | A service running around the clock refreshes or reposts each listing on the schedule the Keilwart sets and collects new applications; it never changes price, dates or conditions, and keeps to each site's terms and rate limits. [#5](https://github.com/Vondor/Keilbot/issues/5) | the Keilwart | a test listing is refreshed on schedule; after a restart the service catches up; a failed update says what happened and what to do | accepted | |
+| R-6 | Runs as a 24/7 service on a Raspberry Pi with Linux, a Linux server, a Windows computer or a cloud instance the fraternity controls; one copy per fraternity. [#6](https://github.com/Vondor/Keilbot/issues/6) | the fraternity and the member who sets it up | an install guide per target that someone new can follow; a week on a Raspberry Pi with test data; comes back by itself after a reboot | accepted | |
+| R-7 | Works with any listing site through replaceable adapters behind one interface. The first adapters (WG-Gesucht, ImmoScout24) are built by the maintainer's own team; adapters for further sites are open to contributors. [#7](https://github.com/Vondor/Keilbot/issues/7) | every Keilwart | a test adapter is added as one new module; one broken adapter does not stop the others | accepted | |
+| R-8 | Later version: sign-in with username and password for the people of one fraternity; one installation per fraternity with several users, never several fraternities in one installation (D-017). [#8](https://github.com/Vondor/Keilbot/issues/8) | the Keilwart, their deputy, members who look after the installation | nothing visible without signing in; two users see the same listings; passwords stored with an established library | accepted | |
+| R-9 | Hand over the Keilwart role whenever the office changes hands: the successor takes over listings, site connections and open applications without the old Keilwart's private passwords, and the old Keilwart loses access. [#9](https://github.com/Vondor/Keilbot/issues/9) | the outgoing and the incoming Keilwart | with invented data, B sees everything A had and A can no longer sign in; a handover checklist in `KEILWART.md` | accepted | |
+| R-11 | Language support and each country's way of recruiting new members: in Germany through room listings; other countries are described by people from there. Priority: Germany, Chile, Eastern Europe, America. [#11](https://github.com/Vondor/Keilbot/issues/11) | fraternities and recruiters outside Germany, and their applicants | every screen in the chosen language with local currency and dates; a missing translation falls back to a stated default; a new language needs only a translation file | accepted | |
+| R-12 | A house can offer a room to incoming exchange (Erasmus) students; only members of a fraternity in their home country are considered, as a declared membership criterion (D-005). Applying abroad through Keilbot is not part of it. [#12](https://github.com/Vondor/Keilbot/issues/12) | members from abroad on an exchange, and the house | with invented data, an offer for one semester shows dates, the house's language and its criteria; the application appears in the overview like any other | accepted | |
+| R-17 | AI native: an MCP server on the same API as the web GUI lets the Keilwart ask their own AI assistant about their listings (status, who applied, who answered, whom to reply to). Off by default; only for the signed-in Keilwart; any action needs their explicit confirmation (D-016). [#17](https://github.com/Vondor/Keilbot/issues/17) | the Keilwart who works with an AI assistant | with invented data, an assistant lists live listings, new applications and applicants without a reply; turning it on states that answers go to the user's AI provider | accepted | |
 
 ## Drafts waiting for the owner's decision
 
-Drafted from the owner's product description (D-007, `docs/VISION.md`). These are suggestions until the owner sets `accepted` on the issue; then a pull request moves the row into the table above.
-
-| Issue | Draft requirement |
-|---|---|
-| #4 | One overview of all listings and all applications |
-| #5 | Listings are updated automatically by a 24/7 service |
-| #6 | Runs on a Raspberry Pi, a Linux server, Windows or a cloud instance |
-| #7 | Works with any listing site through replaceable site adapters |
-| #8 | Later version: sign-in per fraternity with username and password |
-| #9 | Hand over the Keilwart role without losing listings (the AI's suggestion) |
-| #11 | Language and local-rule support per country: Germany, then Chile, then Eastern Europe, then America |
-| #12 | Offer and apply for rooms for Erasmus exchange students |
+None at the moment. A new requirement issue waits here until the owner sets `accepted` on it; then a pull request adds its row to the table above.

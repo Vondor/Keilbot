@@ -19,7 +19,7 @@ What Keilbot assumes the user, called "Keilwart" here, does in every fraternity:
 | K3 | receives applications and answers them | nothing extra: Keilbot collects them from the sites into one overview |
 | K4 | decides, or prepares the decision, whom to invite and whom to offer a room | the final say on every step that affects an applicant; Keilbot only suggests (`AGENTS.md` rules 8 and 11) |
 | K5 | handles applicants' personal data with care and deletes it when the vacancy is filled | a deletion period they can set (`AGENTS.md` rule 13) |
-| K6 | holds the role for a limited time and hands it over to a successor | a way to hand over listings and site access (draft #9) |
+| K6 | holds the role for a limited time and hands it over to a successor | a way to hand over listings and site access (R-9) |
 
 ## 2. Known variations (draft)
 
@@ -33,8 +33,9 @@ Fill these in as fraternities describe their practice. Describe a variation, nev
 | Kind of fraternity | men only, women only, mixed; religious, political, or neither | part of the declared membership criteria (D-005) |
 | Term of office | one semester; one year; open-ended | handover matters most for short terms (K6) |
 | Link to recruitment | the Keilwart also recruits new members ("keilen") and the room is part of that; or renting is separate from recruitment | affects how listings are worded and who reads applications |
-| Listing sites | one site; several; the university's housing board; the fraternity's own website | site adapters (draft #7) |
-| Machines | a Raspberry Pi in the house; a member's server; the fraternity's Windows PC; a rented cloud instance | platform targets (draft #6, Q-001) |
+| Country | Germany recruits through room listings; other countries may recruit differently (R-11) | people from other countries are asked to describe how they recruit, in their language |
+| Listing sites | one site; several; the university's housing board; the fraternity's own website | site adapters (R-7) |
+| Machines | a Raspberry Pi in the house; a member's server; the fraternity's Windows PC; a rented cloud instance | platform targets (R-6, Q-001) |
 
 ## 3. Add your fraternity's variation
 
