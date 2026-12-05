@@ -7,7 +7,9 @@ An application that keeps room listings up to date automatically and helps sort 
 **Status:** Alpha, project setup (M0). Nothing to install yet.
 
 - Rules for every contributor, human or AI: [`AGENTS.md`](AGENTS.md)
+- **Have an idea, a requirement or a definition?** Open an issue with the matching form; how it gets decided: [`AGENTS.md`, "Start here"](AGENTS.md#start-here-how-to-add-something)
 - Contributing: [`CONTRIBUTING.md`](CONTRIBUTING.md)
+- Accepted requirements: [`docs/REQUIREMENTS.md`](docs/REQUIREMENTS.md)
 - Roadmap and decisions: [`docs/ROADMAP.md`](docs/ROADMAP.md), [`docs/DECISIONS.md`](docs/DECISIONS.md)
 
 ## Licence

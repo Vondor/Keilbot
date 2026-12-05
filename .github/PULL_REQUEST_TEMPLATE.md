@@ -4,7 +4,7 @@
 
 ## What and why
 
-<!-- What does this change, and why? Link the roadmap item or issue. -->
+<!-- What does this change, and why? Link the roadmap item or the accepted issue it builds on (AGENTS.md, "Start here"). -->
 
 ## Definition of done (AGENTS.md 7.8)
 
@@ -13,6 +13,7 @@
 - [ ] Tests pass (unit / property / golden-file / migration, as applicable)
 - [ ] Docs updated (`docs/ROADMAP.md`, `docs/ARCHITECTURE.md`, `docs/GLOSSARY.md`, as relevant)
 - [ ] `docs/DECISIONS.md` updated if this makes or changes a decision
+- [ ] Builds on an accepted issue, or is the owner's agent team's own roadmap work (otherwise: draft only)
 - [ ] No `TODO` without an issue reference
 - [ ] Licence header on every new source file
 - [ ] Every commit is signed off (`git commit -s`)

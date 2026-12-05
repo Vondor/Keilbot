@@ -9,6 +9,7 @@
 |---|---|---|---|---|
 | M0.1 Standards files and CI | standard, medium | licence (D-001) | none | `AGENTS.md`, `docs/`, `.github/` |
 | M0.2 Stack decision and first build | strong, high | Q-001 | none | to be planned |
+| M0.3 Open contribution model (D-003) | standard, medium | none | M0.2 | `AGENTS.md`, `CONTRIBUTING.md`, `docs/REQUIREMENTS.md`, `docs/proposals/`, `.github/ISSUE_TEMPLATE/` |
 
 ## User Sprints
 <!-- one block per Sprint (testers, dates), then one line per kept item with a blank line between items, so parallel steps setting their own status never touch neighbouring lines -->
