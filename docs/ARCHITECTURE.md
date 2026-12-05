@@ -3,7 +3,7 @@
 <!-- Keep this current with every structural change; agents read it before planning. -->
 
 ## Overview
-Not designed yet: the stack and structure are decided in M0 (Q-001). The product direction is D-004 (`docs/VISION.md`). Keilbot runs as a 24/7 service on the fraternity's own machine (Raspberry Pi, Linux server, Windows or a cloud instance, #6). The expected parts are a listing updater, site adapters (one per listing site), an application inbox, an overview for the Keilwart, a screening helper and, later, accounts.
+Not designed yet: the stack and structure are decided in M0 (Q-001). The product direction is D-007 (`docs/VISION.md`). Keilbot runs as a 24/7 service on the fraternity's own machine (Raspberry Pi, Linux server, Windows or a cloud instance, #6). The expected parts are a listing updater, site adapters (one per listing site), an application inbox, an overview for the Keilwart, a screening helper and, later, accounts.
 
 ## Components
 | Component | Responsibility | Depends on |

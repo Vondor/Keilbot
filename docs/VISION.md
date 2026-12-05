@@ -1,6 +1,6 @@
 # Vision: what Keilbot is for
 
-The owner's product description (project thread, 2026-12-05), rephrased. The direction is the owner's decision (D-004); the detailed requirements below are drafts in issues until the owner accepts each one (`AGENTS.md`, "Start here").
+The owner's product description (project thread, 2026-12-05), rephrased. The direction is the owner's decision (D-007); the detailed requirements below are drafts in issues until the owner accepts each one (`AGENTS.md`, "Start here").
 
 ## Who it is for
 
@@ -25,7 +25,7 @@ Keilbot is open. People take one of three paths, described at the top of [`AGENT
 
 1. **Install and run** it for their own fraternity ([`INSTALL.md`](INSTALL.md)).
 2. **Shape it**: requirements, definitions (above all the Keilwart role), proposals, questions and bugs, as issues.
-3. **Contribute code**, through an AI agent that follows `AGENTS.md` (D-005).
+3. **Contribute code**, through an AI agent that follows `AGENTS.md` (D-008).
 
 The owner decides what is accepted (D-003).
 

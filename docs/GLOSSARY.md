@@ -8,7 +8,7 @@ To propose a new term or a change, open a "Definition" issue (`AGENTS.md`, "Star
 |---|---|---|---|
 | Anzeige | listing | A room offer the owner publishes on a platform. | setup (D-002) |
 | Bewerbung | application | A person's message asking for the room, with what they wrote about themselves. | setup (D-002) |
-| Keilwart | user | The person in a student fraternity who lets the rooms of the fraternity house; what the role covers differs per fraternity (`docs/KEILWART.md`). | owner, D-004 |
-| Verbindung | fraternity | A student fraternity (Studentenverbindung) that owns or runs a house with rooms to let; each runs its own Keilbot. | owner, D-004 |
-| Anzeigenportal | listing site | A website where listings are published, for example WG-Gesucht or ImmoScout24. | owner, D-004 |
+| Keilwart | user | The person in a student fraternity who lets the rooms of the fraternity house; what the role covers differs per fraternity (`docs/KEILWART.md`). | owner, D-007 |
+| Verbindung | fraternity | A student fraternity (Studentenverbindung) that owns or runs a house with rooms to let; each runs its own Keilbot. | owner, D-007 |
+| Anzeigenportal | listing site | A website where listings are published, for example WG-Gesucht or ImmoScout24. | owner, D-007 |
 | Zusammenfassung | screening summary | Keilbot's short, explainable summary of one application; a suggestion, never a decision. | setup (D-002) |

@@ -1,6 +1,6 @@
 ## Made by
 
-<!-- Required. Pull requests are made by AI agents only (AGENTS.md, path 3, D-005). Name the agent's tool and model, e.g. "Example Assistant (model-name 1.2)", and the person it works for. For a fix of a supporter's finding: "based on <tool>'s finding" and the issue link. -->
+<!-- Required. Pull requests are made by AI agents only (AGENTS.md, path 3, D-008). Name the agent's tool and model, e.g. "Example Assistant (model-name 1.2)", and the person it works for. For a fix of a supporter's finding: "based on <tool>'s finding" and the issue link. -->
 
 - [ ] This pull request was made by the AI agent named above, which read `AGENTS.md` in full
 

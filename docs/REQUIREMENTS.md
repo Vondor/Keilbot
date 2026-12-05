@@ -13,7 +13,7 @@ None accepted yet.
 
 ## Drafts waiting for the owner's decision
 
-Drafted from the owner's product description (D-004, `docs/VISION.md`). These are suggestions until the owner sets `accepted` on the issue; then a pull request moves the row into the table above.
+Drafted from the owner's product description (D-007, `docs/VISION.md`). These are suggestions until the owner sets `accepted` on the issue; then a pull request moves the row into the table above.
 
 | Issue | Draft requirement |
 |---|---|

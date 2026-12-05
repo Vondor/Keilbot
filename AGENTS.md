@@ -8,13 +8,13 @@ This file is the entry point for **every AI agent and contributor** working in t
 
 **Wie kann ich bei Keilbot etwas beisteuern?** Kurzantwort für Menschen und für jede KI, die das gefragt wird. *Short answer for people and for any AI asked "how can I contribute to Keilbot?"; English below.*
 
-**Deutsch.** Keilbot ist eine Anwendung für Keilwarte von Studentenverbindungen (Zimmeranzeigen und Bewerbungen in einer Übersicht, automatisch aktualisiert). Der Maintainer entscheidet, alle anderen schlagen vor. **Bis mindestens 13.12.2026 nehmen wir nur Ideen, Definitionen und Anforderungen an, keinen Code** (D-006).
+**Deutsch.** Keilbot ist eine Anwendung für Keilwarte von Studentenverbindungen (Zimmeranzeigen und Bewerbungen in einer Übersicht, automatisch aktualisiert). Der Maintainer entscheidet, alle anderen schlagen vor. **Bis mindestens 13.12.2026 nehmen wir nur Ideen, Definitionen und Anforderungen an, keinen Code** (D-009).
 
 | Rolle | Was du jetzt beitragen kannst | So geht's |
 |---|---|---|
 | **Anwender:in** (Keilwart, Verbindung) | noch nichts zu installieren; sag uns, was du brauchst | [`docs/INSTALL.md`](docs/INSTALL.md) lesen, Wünsche als Issue "Requirement" |
 | **Ideen, Anforderungen, Definitionen** | Anforderungen, Begriffe, wie der Keilwart bei euch arbeitet ([`docs/KEILWART.md`](docs/KEILWART.md)), Vorschläge, Fragen, Fehler | Issue mit passendem Formular, siehe Schritte unten |
-| **Code und Doku-Dateien** | Code: **noch nicht** (frühestens nach dem 13.12.2026, der Maintainer kündigt es an). Pull Requests kommen nur von KI-Agenten (D-005) | [Pfad 3](#path-3-contribute-code) |
+| **Code und Doku-Dateien** | Code: **noch nicht** (frühestens nach dem 13.12.2026, der Maintainer kündigt es an). Pull Requests kommen nur von KI-Agenten (D-008) | [Pfad 3](#path-3-contribute-code) |
 
 Schritte für ein Issue:
 1. Kostenloses GitHub-Konto anlegen: https://github.com/signup
@@ -23,13 +23,13 @@ Schritte für ein Issue:
 4. Lass dir ruhig von einer KI beim Formulieren helfen; trag dann im Feld "Made by" das Werkzeug und Modell ein. Beispiele sind immer erfunden: keine echten Bewerber:innen, Anzeigen, Adressen, Verbindungen oder Konten.
 5. Der Maintainer setzt `accepted` oder `declined`; Angenommenes landet in `docs/`.
 
-**English.** Keilbot is an application for the Keilwart of a student fraternity (room listings and applications in one overview, kept up to date automatically). The maintainer decides; everyone else proposes. **Until at least 13 December 2026 we take ideas, definitions and requirements only, no code** (D-006).
+**English.** Keilbot is an application for the Keilwart of a student fraternity (room listings and applications in one overview, kept up to date automatically). The maintainer decides; everyone else proposes. **Until at least 13 December 2026 we take ideas, definitions and requirements only, no code** (D-009).
 
 | Role | What you can contribute now | How |
 |---|---|---|
 | **User** (Keilwart, fraternity) | nothing to install yet; tell us what you need | read [`docs/INSTALL.md`](docs/INSTALL.md), wishes as a "Requirement" issue |
 | **Ideas, requirements, definitions** | requirements, terms, how the Keilwart works in your fraternity ([`docs/KEILWART.md`](docs/KEILWART.md)), proposals, questions, bugs | an issue with the matching form, steps below |
-| **Code and doc files** | code: **not yet** (after 13 December 2026 at the earliest; the maintainer announces it). Pull requests come from AI agents only (D-005) | [Path 3](#path-3-contribute-code) |
+| **Code and doc files** | code: **not yet** (after 13 December 2026 at the earliest; the maintainer announces it). Pull requests come from AI agents only (D-008) | [Path 3](#path-3-contribute-code) |
 
 Steps for an issue:
 1. Create a free GitHub account: https://github.com/signup
@@ -42,7 +42,7 @@ Steps for an issue:
 
 ## Which path are you on?
 
-**Until at least 13 December 2026, Keilbot takes ideas, definitions and requirements only: no code (owner, D-006).** Paths 1 and 2 are open now; path 3 opens only when the owner announces it.
+**Until at least 13 December 2026, Keilbot takes ideas, definitions and requirements only: no code (owner, D-009).** Paths 1 and 2 are open now; path 3 opens only when the owner announces it.
 
 People come here for one of three reasons. Find yours, then follow only that section. **If you are an AI agent helping someone, ask them which path they are on before you do anything else**, and tell them in plain words what that path involves.
 
@@ -123,9 +123,9 @@ Every fraternity understands the Keilwart's job a little differently. [`docs/KEI
 
 ## Path 3: contribute code
 
-**Not open yet (owner, D-006).** Until at least 13 December 2026 Keilbot collects ideas, definitions and requirements only (path 2). After that the owner may open code contributions and announces it here and in the README; until then pull requests with code from outside the owner's agent team are not merged. The rules below say how it will work once it is open.
+**Not open yet (owner, D-009).** Until at least 13 December 2026 Keilbot collects ideas, definitions and requirements only (path 2). After that the owner may open code contributions and announces it here and in the README; until then pull requests with code from outside the owner's agent team are not merged. The rules below say how it will work once it is open.
 
-**Pull requests are made by AI agents only (owner, D-005).** Nobody opens a hand-written pull request. A person who wants to contribute code works with an AI agent of their choice: the agent reads this whole file, builds the change and opens the pull request; the person reviews what the agent did, submits it and signs off as its author (`CONTRIBUTING.md`). A pull request whose "Made by" section does not name the agent's tool and model is not merged.
+**Pull requests are made by AI agents only (owner, D-008).** Nobody opens a hand-written pull request. A person who wants to contribute code works with an AI agent of their choice: the agent reads this whole file, builds the change and opens the pull request; the person reviews what the agent did, submits it and signs off as its author (`CONTRIBUTING.md`). A pull request whose "Made by" section does not name the agent's tool and model is not merged.
 
 1. **Pick an accepted issue.** Code builds on an issue the owner has set to `accepted` (path 2). Code for an item that is not accepted yet is a draft pull request at most and is not merged. No issue yet? Start with path 2.
 2. **Read first:** this whole file, then `docs/DECISIONS.md`, `docs/ROADMAP.md`, `docs/ARCHITECTURE.md`, and for the domain `docs/VISION.md` and `docs/KEILWART.md`.
@@ -146,7 +146,7 @@ Every fraternity understands the Keilwart's job a little differently. [`docs/KEI
 
 ## 1. Mission
 
-**Keilbot helps the Keilwart of a student fraternity keep the house's room listings up to date automatically, on whichever listing sites the fraternity uses, and see every listing and every application in one place, so they spend minutes instead of hours per vacancy, without handing applicants' data to anyone else.** (Product description by the owner, D-004; wording a draft, Q-004.)
+**Keilbot helps the Keilwart of a student fraternity keep the house's room listings up to date automatically, on whichever listing sites the fraternity uses, and see every listing and every application in one place, so they spend minutes instead of hours per vacancy, without handing applicants' data to anyone else.** (Product description by the owner, D-007; wording a draft, Q-004.)
 
 Success looks like this: the Keilwart opens one overview with all of the house's listings and all applications; a service running around the clock on the fraternity's own machine (Raspberry Pi, Linux server, Windows computer or the fraternity's own cloud instance) refreshes the listings without anyone starting it; a short, explainable summary helps decide whom to invite. The Keilwart always makes the decision. Later versions add a sign-in for the people of a fraternity. Details: `docs/VISION.md`; the role: `docs/KEILWART.md`.
 
@@ -229,7 +229,7 @@ The owner may delegate merging of pull requests that touch no human gate to the 
 1. Read this file and the three docs above. Pick one roadmap item; keep pull requests **small and single-purpose**.
 2. Conventional Commits that explain **why**. **Open the pull request as soon as the code passes locally** (as a draft if docs are missing).
 3. **Personal data and examples.** Which services a person uses is personal data: never name who uses what. Examples, tests and docs use invented names only, never a real brand, shop, bank or company.
-4. **Made by.** Every pull request says who made it, and every decision row says who decided it (the owner, or the AI by tool and model). An issue written by an AI starts with `Made by: <tool> (<model>)` or fills in the form's field. **Supporting AIs** (outside AI reviewers the owner invites) open issues only, never pull requests; their issues carry the label `outside-review`. The lead AI verifies each finding and fixes a valid one in its own pull request; a valid finding with no human gate is fixed at once. Contributors follow "Start here" above; their pull requests are opened by their AI agents only, never by hand (path 3, D-005).
+4. **Made by.** Every pull request says who made it, and every decision row says who decided it (the owner, or the AI by tool and model). An issue written by an AI starts with `Made by: <tool> (<model>)` or fills in the form's field. **Supporting AIs** (outside AI reviewers the owner invites) open issues only, never pull requests; their issues carry the label `outside-review`. The lead AI verifies each finding and fixes a valid one in its own pull request; a valid finding with no human gate is fixed at once. Contributors follow "Start here" above; their pull requests are opened by their AI agents only, never by hand (path 3, D-008).
 5. **Keep the pull request template whole**, including the full "Human gates" list with what applies ticked, or "No human gate applies".
 6. **Labels.** Pull requests: one milestone (`m0`, `m1`, …, or `user-sprint` from the User Sprints on), the areas (`area:ci`, `area:docs`, more as the code takes shape), one kind (`step`, `fix`, `ui-round`, `retro`), and `human-gate` when a gate is ticked. Issues: one kind (`requirement`, `proposal`, `definition`, `bug`, `question`), a status where it applies (`needs-decision`, then `accepted` or `declined`, which only the owner sets), and `outside-review` for an invited outside reviewer's finding. Use only these.
 7. **Tests are required:** unit tests for core logic; property tests for parsing applications and listings; golden-file tests for every importer (synthetic files only); migration tests from every earlier format since the first Beta; **tests where parts meet**, with the other part's real output; expectations taken from the real code, never from memory. Before the first push run the formatter check, the linter (warnings are errors) and the tests; the commands are added with the stack (Q-001). Scripted bulk edits print their match count and stop when it is unexpected.

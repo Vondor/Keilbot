@@ -6,7 +6,7 @@ Keilbot is built for the person in a student fraternity who lets the rooms of th
 2. the **variations** that are known, and
 3. how to **add your fraternity's variation**.
 
-**Status: draft.** The common core and the variations below were drafted by Claude Code (Claude Opus 5.5) from the owner's product description (D-004). Each point becomes binding only when the owner accepts it through a "Definition" issue (`AGENTS.md`, "Start here"). Until then, design work treats them as assumptions to check, not as rules.
+**Status: draft.** The common core and the variations below were drafted by Claude Code (Claude Opus 5.5) from the owner's product description (D-007). Each point becomes binding only when the owner accepts it through a "Definition" issue (`AGENTS.md`, "Start here"). Until then, design work treats them as assumptions to check, not as rules.
 
 ## 1. Common core (draft)
 

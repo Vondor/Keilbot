@@ -12,9 +12,9 @@ Everything starts as an issue with the matching form: **Requirement**, **Proposa
 
 ## Pull requests
 
-**Code contributions are not open yet** (`AGENTS.md`, path 3, D-006): until at least 13 December 2026 Keilbot takes ideas, definitions and requirements as issues only. The maintainer announces when code opens; the rules below apply from then.
+**Code contributions are not open yet** (`AGENTS.md`, path 3, D-009): until at least 13 December 2026 Keilbot takes ideas, definitions and requirements as issues only. The maintainer announces when code opens; the rules below apply from then.
 
-**Pull requests are made by AI agents only** (`AGENTS.md`, path 3, D-005). Work with an AI agent of your choice: it reads `AGENTS.md`, builds the change and opens the pull request; you review its work, submit it and sign off. A pull request whose "Made by" section does not name the agent's tool and model is not merged.
+**Pull requests are made by AI agents only** (`AGENTS.md`, path 3, D-008). Work with an AI agent of your choice: it reads `AGENTS.md`, builds the change and opens the pull request; you review its work, submit it and sign off. A pull request whose "Made by" section does not name the agent's tool and model is not merged.
 
 - Link the accepted issue your change builds on. A change for an item that is not accepted yet can be a draft pull request to show the idea; it is not merged before the maintainer accepts the item.
 - Branch from the current default branch; one single-purpose change per pull request; Conventional Commits.
