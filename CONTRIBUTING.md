@@ -12,12 +12,12 @@ Everything starts as an issue with the matching form: **Requirement**, **Proposa
 
 ## Pull requests
 
-**Code contributions are not open yet** (`AGENTS.md`, path 3, D-009): until at least 13 December 2026 Keilbot takes ideas, definitions and requirements as issues only. The maintainer announces when code opens; the rules below apply from then.
+**Merges of code into `main` are not open yet** (`AGENTS.md`, path 3, D-009; clarified by D-022): issues remain the main path for `main`, and until at least 13 December 2026 no code is merged into `main`. The maintainer announces when code contributions open. In the meantime, a separate branch (for example on a fork, or shown as a draft pull request) with concrete commit suggestions linked from a matching issue is welcome to illustrate an idea, requirement or proposal, as long as it follows the rules below (AI-made, handle/pseudonym DCO sign-off, no real names or personal data, synthetic examples only) and stays non-binding until accepted.
 
 **Pull requests are made by AI agents only** (`AGENTS.md`, path 3, D-008). Work with an AI agent of your choice: it reads `AGENTS.md`, builds the change and opens the pull request; you review its work, submit it and sign off. A pull request whose "Made by" section does not name the agent's tool and model is not merged.
 
-- Requirements, definitions and Keilwart experience are **issues first**; a pull request that records one comes only after the maintainer accepted the issue. Code drops are analysed by the project's engineers (D-019).
-- Link the accepted issue your change builds on. A change for an item that is not accepted yet can be a draft pull request to show the idea; it is not merged before the maintainer accepts the item.
+- Requirements, definitions and Keilwart experience are **issues first** for `main`; a pull request that records one into `main` comes only after the maintainer accepted the issue (D-019). A separate branch or draft pull request with concrete commit suggestions linked from the issue is still welcome to illustrate the suggestion (D-022). Code drops are analysed by the project's engineers (D-019).
+- Link the matching issue your change builds on. For an item that is not accepted yet (or while merges into `main` are closed), a separate branch on a fork or a draft pull request with concrete commit suggestions is welcome as a non-binding illustration; it is never merged into `main` before the maintainer accepts the item and opens code contributions (D-009, D-022).
 - Branch from the current default branch; one single-purpose change per pull request; Conventional Commits.
 - Sign off every commit (`git commit -s`) under the Developer Certificate of Origin, as the person who submits it. If an AI agent helped, you are still the author who signs off.
 - Fill in the pull request template completely, including the whole "Human gates" list.
