@@ -6,7 +6,9 @@ This is **path 1** in [`AGENTS.md`](../AGENTS.md#which-path-are-you-on): using K
 
 ## How installing will work
 
-**Containers first (D-011).** Keilbot will ship as a container image with a ready compose file. You install a container runtime (for example Docker or Podman) once, then start Keilbot with one command; the same setup works on every machine below. Other ways may follow later.
+**Containers first (D-011, D-025).** Keilbot will ship primarily as a Debian-based container image (ARM64 and x86-64) with a ready compose file. You install a container runtime (for example Docker or Podman) once, then start Keilbot with one command; the same setup works on every machine below.
+
+**Flatpak and Snap (D-026, R-43).** Alongside the container setup, Keilbot will also ship as a Snap package and a Flatpak package for Linux. Snap supports background service operation across reboots on headless 24/7 Linux hosts, servers, and Raspberry Pi; Flatpak targets Linux desktop sessions using standard sandbox portals. Both keep applicants' data local on your machine with no telemetry.
 
 **Database (D-012).** Keilbot uses SQLite by default, which needs no setup. If your fraternity already runs MySQL/MariaDB or PostgreSQL, you can point Keilbot at it instead.
 
