@@ -12,7 +12,7 @@ Everything starts as an issue with the matching form: **Requirement**, **Proposa
 
 ## Pull requests
 
-**Merges of code into `main` are not open yet** (`AGENTS.md`, path 3, D-009; clarified by D-022): issues remain the main path for `main`, and until at least 13 December 2026 no code is merged into `main`. The maintainer announces when code contributions open. In the meantime, a separate branch (for example on a fork, or shown as a draft pull request) with concrete commit suggestions linked from a matching issue is welcome to illustrate an idea, requirement or proposal, as long as it follows the rules below (AI-made, handle/pseudonym DCO sign-off, no real names or personal data, synthetic examples only) and stays non-binding until accepted.
+**Merges of code into `main` are not open yet** (`AGENTS.md`, path 3, D-009, D-028; clarified by D-022): issues remain the main path for `main`, and until mid-January 2027 no code is merged into `main`. The maintainer sets the exact date later and announces when code contributions open. In the meantime, a separate branch (for example on a fork, or shown as a draft pull request) with concrete commit suggestions linked from a matching issue is welcome to illustrate an idea, requirement or proposal, as long as it follows the rules below (AI-made, handle/pseudonym DCO sign-off, no real names or personal data, synthetic examples only) and stays non-binding until accepted.
 
 **Pull requests are made by AI agents only** (`AGENTS.md`, path 3, D-008). Work with an AI agent of your choice: it reads `AGENTS.md`, builds the change and opens the pull request; you review its work, submit it and sign off. A pull request whose "Made by" section does not name the agent's tool and model is not merged.
 
