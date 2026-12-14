@@ -28,13 +28,14 @@ Fill these in as fraternities describe their practice. Describe a variation, nev
 | Area | Variations seen or expected | What it means for Keilbot |
 |---|---|---|
 | Who lets the rooms | the Keilwart; a separate house warden (Hauswart); the alumni association or house association that owns the house; a committee | the user role must not be tied to one title; the word shown in the app may need to be configurable |
+| Holders | one person; several people sharing the office at the same time | each holder signs in separately with equal rights, and every action shows who did it (R-49) |
 | Who decides on a tenant | the Keilwart alone; the Keilwart with the chair; the members' meeting (Convent); the house association | Keilbot may need to share a shortlist with others before an invitation is sent |
 | Who may rent | anyone; students only; members and prospective members only; men only, women only or mixed; members of a denomination; other criteria set by the fraternity | every kind of fraternity is legitimate (D-005): the installation declares its membership criteria openly, listings show them, and the Keilwart decides. Nothing beyond the declared criteria may use a protected characteristic (`AGENTS.md` principle 1, rule 12) |
 | Kind of fraternity | men only, women only, mixed; religious, political, or neither | part of the declared membership criteria (D-005) |
 | Term of office | one semester; one year; open-ended | handover matters most for short terms (K6) |
 | Link to recruitment | the Keilwart also recruits new members ("keilen") and the room is part of that; or renting is separate from recruitment | affects how listings are worded and who reads applications |
 | Country | Germany recruits through room listings; other countries may recruit differently (R-11) | people from other countries are asked to describe how they recruit, in their language |
-| Listing sites | one site; several; the university's housing board; the fraternity's own website | site adapters (R-7) |
+| Listing sites | one site; several; the university's housing board; the fraternity's own website; the fraternity's social media account | site adapters (R-7); social media channels publish only (R-48) |
 | Machines | a Raspberry Pi in the house; a member's server; the fraternity's Windows PC; a rented cloud instance | platform targets (R-6, Q-001) |
 
 ## 3. Add your fraternity's variation
